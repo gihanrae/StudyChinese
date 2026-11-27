@@ -279,3 +279,9 @@ body.gp:not(.em) #hubs{z-index:4;pointer-events:none}
 .c:hover .nd,.nd:hover{opacity:.9}
 .c.nw .nd{display:block}
 @media (pointer:coarse){.nd{width:6px;height:6px}.nd::after{inset:-10px}}
+
+/* mobile perf: while panning/zooming, drop everything that forces re-paint of many cards */
+#world{backface-visibility:hidden}
+body.mv #world{will-change:transform}
+body.mv .c,body.mv .hub,body.mv .c .py,body.mv .c em{transition:none!important;animation:none!important}
+body.mv .c{box-shadow:none!important}

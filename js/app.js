@@ -244,11 +244,15 @@ function layout(){arrange();build();cullQ()}
 /* view: wheel zoom, middle-drag / drag-background pan, pinch + one-finger pan on touch */
 var MINK=.05,MAXK=40;
 /* viewport culling: cards outside the screen are not painted */
-var cq=0;function cullQ(){if(!cq)cq=requestAnimationFrame(cull)}
-function cull(){cq=0;var k=V.k,l=-V.x/k-80,t=-V.y/k-80,r=(innerWidth-V.x)/k+80,b=(innerHeight-V.y)/k+80;
+var cq=0,cl=0;function cullQ(){if(cq)return;var w=Math.max(0,140-(performance.now()-cl));cq=w?setTimeout(function(){cq=requestAnimationFrame(cull)},w):requestAnimationFrame(cull)}
+function cull(){cq=0;cl=performance.now();var k=V.k,m=240,l=-V.x/k-m,t=-V.y/k-m,r=(innerWidth-V.x)/k+m,b=(innerHeight-V.y)/k+m;
  for(var i=0;i<items.length;i++){var it=items[i],o=it.gx<l||it.gx>r||it.gy<t||it.gy>b;if(o!==it.oc){it.oc=o;it.el.classList.toggle('oc',o)}}}
-function applyV(){cullQ();world.style.transform='translate('+V.x+'px,'+V.y+'px) scale('+V.k+')';
- world.style.setProperty('--hs',1);world.style.setProperty('--ss',1);world.classList.toggle('lod',V.k<.2);hideTip()}
+world.style.setProperty('--hs',1);world.style.setProperty('--ss',1);
+var av=0,mvT=0,lodOn=false;
+function applyV(){cullQ();if(!document.body.classList.contains('mv'))document.body.classList.add('mv');clearTimeout(mvT);mvT=setTimeout(function(){document.body.classList.remove('mv')},180);
+ if(!av)av=requestAnimationFrame(function(){av=0;world.style.transform='translate3d('+V.x+'px,'+V.y+'px,0) scale('+V.k+')';
+  var l=V.k<.2;if(l!==lodOn){lodOn=l;world.classList.toggle('lod',l)}});
+ if(tip.classList.contains('on')||tipFor)hideTip()}
 function setView(x,y,k,anim){
  clearTimeout(setView.t);
  if(anim){world.style.transition='transform .55s cubic-bezier(.2,.8,.2,1)';setView.t=setTimeout(function(){world.style.transition=''},600)}
