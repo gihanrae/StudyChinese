@@ -43,8 +43,8 @@ a.gh{display:inline-flex;align-items:center;color:var(--mut);padding:2px}a.gh:ho
 @keyframes pop{0%{box-shadow:0 0 0 0 hsl(var(--h) 70% 55% / .55)}100%{box-shadow:0 0 0 12px hsl(var(--h) 70% 55% / 0)}}
 .c.pop{animation:pop .45s ease-out}
 .c .py,.c em{opacity:0;transform:translateY(5px);transition:opacity .2s ease,transform .35s cubic-bezier(.34,1.56,.64,1);overflow-wrap:anywhere}
-.c .py{font-size:calc(9.5px*var(--z,1));color:var(--fg)}
-.c em{font-style:normal;font-size:calc(9px*var(--z,1));line-height:1.1;color:var(--mut)}
+.c .py{font-size:calc(8.5px*var(--z,1));color:var(--fg)}
+.c em{font-style:normal;font-size:calc(8px*var(--z,1));line-height:1.1;color:var(--mut)}
 .c[data-s="1"] .py,.c[data-s="2"] .py,.c[data-s="2"] em{opacity:1;transform:none}
 .c[data-s="2"] em{transition-delay:.08s}
 @media (prefers-reduced-motion:reduce){.c.pop{animation:none}.c .py,.c em{transform:none;transition:opacity .15s}}
@@ -228,7 +228,7 @@ body.em .hub{outline:1px dashed var(--gh);outline-offset:2px}body.em .c{cursor:t
 .hub.sub{white-space:nowrap;max-width:132px}.hub.root{width:60px;height:60px}.hub.root b{font-size:20px}
 
 /* squares + compact: headers are 1 tile, same size as cards */
-.c{width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:4px}
+.c{width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:4px}
 .hub,.hub.sub,.hub.root{width:56px;height:56px;min-width:0;max-width:none;padding:2px;border-radius:4px;flex-direction:column;gap:1px;white-space:normal;line-height:1.05;text-align:center;overflow:visible}
 .hub b,.hub.sub b{max-width:none;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;white-space:normal;overflow-wrap:anywhere;font-size:10px}
 .hub small{font-size:9px}
@@ -285,3 +285,14 @@ body.gp:not(.em) #hubs{z-index:4;pointer-events:none}
 body.mv #world{will-change:transform}
 body.mv .c,body.mv .hub,body.mv .c .py,body.mv .c em{transition:none!important;animation:none!important}
 body.mv .c{box-shadow:none!important}
+
+#tip .tg{margin-top:5px;padding-top:4px;border-top:1px solid var(--ln,#ddd);font-size:12px;color:var(--mut);white-space:pre-line}
+
+.c.st::after{content:"";position:absolute;right:3px;bottom:3px;width:7px;height:7px;background:radial-gradient(circle,var(--mut) 1px,transparent 1.4px) 0 0/3.5px 3.5px;opacity:.7;pointer-events:none}
+.sp2{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center;padding:12px;animation:fadein .15s ease}
+.sp2[hidden]{display:none}
+.sb{background:var(--bg);border:1px solid var(--ln);border-radius:10px;padding:8px;max-width:min(560px,96vw);max-height:90vh;overflow:auto;box-shadow:0 12px 40px rgba(0,0,0,.25)}
+.sgd{display:grid;gap:3px}
+.sc{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:4px 2px;border:1px solid var(--ln);border-radius:5px;min-width:0;text-align:center}
+.sc .sh{font:400 15px/1.1 "LXGW WenKai TC","Kaiti SC",STKaiti,KaiTi,serif}
+.sc .sy{font-size:9px;color:var(--fg)}.sc .sm2{font-style:normal;font-size:9px;color:var(--mut)}
