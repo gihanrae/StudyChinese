@@ -8,9 +8,8 @@ Hover a character to see its stroke order. Check pinyin and meaning. Build sente
 | Do | How |
 |---|---|
 | Stroke order | Hover (loops while hovered) |
-| Pinyin | Click / tap |
-| Meaning + example | Hold |
-| Map | Scroll = zoom (up to 40×, double-click a card = fit that card, again = fit all), middle-drag (or drag empty space) = pan, pinch / one finger on phone, double-click empty space = Fit |
+| Pinyin + meaning + example | Click / tap (or hold) |
+| Map | Scroll = zoom (up to 40×), middle-drag (or drag empty space) = pan, pinch / one finger on phone, **Fit** button = fit all |
 | Layout | Each group is its own compact block of cards (cards are 44px, 2px gap; blocks sit 6px apart, 3×). Blocks are packed tightly (shapes chosen to fill gaps), so the order is roughly, not exactly, the vocab-file order. Search re-packs the blocks around the matches, **Fit** or the 汉语 dot shows everything. **Groups** in the top bar shows tiny dim group names on each group's first row (remembered); full labels with edit buttons appear in **Edit** mode |
 | Attention | Every pinyin / meaning check is counted. Most-checked words get a slightly deeper colour. **Reset counts** clears them |
 | Build a sentence | Drag cards into the bottom box, or type hanzi / pinyin / English and press Enter |
@@ -18,7 +17,7 @@ Hover a character to see its stroke order. Check pinyin and meaning. Build sente
 | Search | Hanzi, pinyin (no tones) or English. Type `new` to see only new words |
 | Grammar | Hold a card: grammar note shows under the example. In `vocab.js` add `\| ~note` as the last field |
 | Sets | Cards with a dotted corner (星期一, 一号) open the full week / 1-31 calendar on click. Add `\| >name` and a `window.SETS` entry in `vocab.js` |
-| New dot | Small, soft red dot on a card = new word. Click it to clear. Edit mode: **New** toggle in the word form, **Clear new** clears all. In `vocab.js` add `\| new` as the 5th field |
+| New dot | Small, soft red dot on a card = new word. It stays until cleared. Edit mode: **New** toggle in the word form, **Clear new** clears all. In `vocab.js` add `\| new` as the 5th field |
 
 Pinyin and meaning hide again after 4 seconds.
 

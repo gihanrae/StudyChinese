@@ -274,7 +274,7 @@ body.gp:not(.em) #hubs{z-index:4;pointer-events:none}
 .intro .gt{animation:fadein .8s ease .6s backwards}
 
 /* new-word dot (click it to clear) */
-.nd{display:none;position:absolute;top:4px;right:4px;width:4px;height:4px;border-radius:50%;background:#d9776a;opacity:.55;cursor:pointer;z-index:2;transition:opacity .15s}
+.nd{display:none;position:absolute;top:4px;right:4px;width:4px;height:4px;border-radius:50%;background:#d9776a;opacity:.55;z-index:2;transition:opacity .15s}
 .nd::after{content:"";position:absolute;inset:-8px}
 .c:hover .nd,.nd:hover{opacity:.9}
 .c.nw .nd{display:block}

@@ -129,18 +129,7 @@ window.VOCAB=`
 星期一 | xīngqīyī | Monday | 星期一我有课。 | new | >week | ~星期 + 一二三四五六 · 天/日 for Sunday · 几 = which
 一号 | yī hào | the 1st | 今天一号。 | >cal | ~数 + 号 (spoken) · 日 written · 几号 = which date
 [time/Months]
-一月 | yīyuè | January | 今年一月我去北京。| new | ~数 + 月 (no 个) · 几月 = which month
-二月 | èryuè | February | 今年二月我去北京。| new
-三月 | sānyuè | March | 今年三月我去北京。| new
-四月 | sìyuè | April | 今年四月我去北京。| new
-五月 | wǔyuè | May | 今年五月我去北京。| new
-六月 | liùyuè | June | 今年六月我去北京。| new
-七月 | qīyuè | July | 今年七月我去北京。| new
-八月 | bāyuè | August | 今年八月我去北京。| new
-九月 | jiǔyuè | September | 今年九月我去北京。| new
-十月 | shíyuè | October | 今年十月我去北京。| new
-十一月 | shíyīyuè | November | 今年十一月我去北京。| new
-十二月 | shíèryuè | December | 今年十二月我去北京。| new
+一月 | yīyuè | January | 今年一月我去北京。| new | >month | ~数 + 月 (no 个) · 几月 = which month
 [time/Zodiac]
 鼠 | shǔ | rat | 我属鼠。| new | ~我属 + animal · 你属什么？
 牛 | niú | ox | 我属牛。| new
@@ -331,4 +320,4 @@ window.VOCAB=`
 现在 | xiànzài | now | 现在我很忙。 | ~time word before verb
 
 `;
-window.SETS={"week": {"c": 7, "l": ["星期一 | xīngqīyī | Monday", "星期二 | xīngqīèr | Tuesday", "星期三 | xīngqīsān | Wednesday", "星期四 | xīngqīsì | Thursday", "星期五 | xīngqīwǔ | Friday", "星期六 | xīngqīliù | Saturday", "星期天 | xīngqītiān | Sunday"]}, "cal": {"c": 7, "l": ["一号 | yī hào | 1", "二号 | èr hào | 2", "三号 | sān hào | 3", "四号 | sì hào | 4", "五号 | wǔ hào | 5", "六号 | liù hào | 6", "七号 | qī hào | 7", "八号 | bā hào | 8", "九号 | jiǔ hào | 9", "十号 | shí hào | 10", "十一号 | shíyī hào | 11", "十二号 | shíèr hào | 12", "十三号 | shísān hào | 13", "十四号 | shísì hào | 14", "十五号 | shíwǔ hào | 15", "十六号 | shíliù hào | 16", "十七号 | shíqī hào | 17", "十八号 | shíbā hào | 18", "十九号 | shíjiǔ hào | 19", "二十号 | èrshí hào | 20", "二十一号 | èrshíyī hào | 21", "二十二号 | èrshíèr hào | 22", "二十三号 | èrshísān hào | 23", "二十四号 | èrshísì hào | 24", "二十五号 | èrshíwǔ hào | 25", "二十六号 | èrshíliù hào | 26", "二十七号 | èrshíqī hào | 27", "二十八号 | èrshíbā hào | 28", "二十九号 | èrshíjiǔ hào | 29", "三十号 | sānshí hào | 30", "三十一号 | sānshíyī hào | 31"]}};
+window.SETS={"week": {"c": 7, "l": ["星期一 | xīngqīyī | Monday", "星期二 | xīngqīèr | Tuesday", "星期三 | xīngqīsān | Wednesday", "星期四 | xīngqīsì | Thursday", "星期五 | xīngqīwǔ | Friday", "星期六 | xīngqīliù | Saturday", "星期天 | xīngqītiān | Sunday"]}, "cal": {"c": 7, "l": ["一号 | yī hào | 1", "二号 | èr hào | 2", "三号 | sān hào | 3", "四号 | sì hào | 4", "五号 | wǔ hào | 5", "六号 | liù hào | 6", "七号 | qī hào | 7", "八号 | bā hào | 8", "九号 | jiǔ hào | 9", "十号 | shí hào | 10", "十一号 | shíyī hào | 11", "十二号 | shíèr hào | 12", "十三号 | shísān hào | 13", "十四号 | shísì hào | 14", "十五号 | shíwǔ hào | 15", "十六号 | shíliù hào | 16", "十七号 | shíqī hào | 17", "十八号 | shíbā hào | 18", "十九号 | shíjiǔ hào | 19", "二十号 | èrshí hào | 20", "二十一号 | èrshíyī hào | 21", "二十二号 | èrshíèr hào | 22", "二十三号 | èrshísān hào | 23", "二十四号 | èrshísì hào | 24", "二十五号 | èrshíwǔ hào | 25", "二十六号 | èrshíliù hào | 26", "二十七号 | èrshíqī hào | 27", "二十八号 | èrshíbā hào | 28", "二十九号 | èrshíjiǔ hào | 29", "三十号 | sānshí hào | 30", "三十一号 | sānshíyī hào | 31"]}, "month": {"c": 6, "l": ["一月 | yīyuè | January", "二月 | èryuè | February", "三月 | sānyuè | March", "四月 | sìyuè | April", "五月 | wǔyuè | May", "六月 | liùyuè | June", "七月 | qīyuè | July", "八月 | bāyuè | August", "九月 | jiǔyuè | September", "十月 | shíyuè | October", "十一月 | shíyīyuè | November", "十二月 | shíèryuè | December"]}};
