@@ -16,8 +16,8 @@ window.VOCAB=`
 孩子 | háizi | child | 他们有两个孩子。 | ~数 + 个 + 孩子: 两个孩子
 家 | jiā | family / home | 他们是我家人。 | ~我家 · 家人 = family members
 男朋友 | nánpéngyou | boyfriend | 他是我男朋友。 | ~我男朋友 · 女朋友 = girlfriend
-女儿 | nǚ'ér | daughter | 他有一个女儿。| new | ~有 + 数 + 个 + 女儿
-儿子 | érzi | son | 我有两个儿子。| new | ~有 + 数 + 个 + 儿子
+女儿 | nǚ'ér | daughter | 他有一个女儿。| ~有 + 数 + 个 + 女儿
+儿子 | érzi | son | 我有两个儿子。| ~有 + 数 + 个 + 儿子
 [people/Jobs]
 老师 | lǎoshī | teacher | 她是老师。 | ~A 是 老师 · surname + 老师: 王老师
 医生 | yīshēng | doctor | 他是医生。 | ~A 是 + job (no 个)
@@ -69,15 +69,15 @@ window.VOCAB=`
 教育 | jiàoyù | education | 我们学院的教育很好。 | ~noun · 教育 + 学院
 文化 | wénhuà | culture | 我也要学中国文化。 | ~中国文化 · subject noun
 京剧 | jīngjù | Beijing opera | 我要看京剧。 | ~看/喜欢 + 京剧
-课 | kè | class / lesson | 我下午有课。| new | ~有课 · 上课 = attend class
+课 | kè | class / lesson | 我下午有课。| ~有课 · 上课 = attend class
 [things/Places]
 国 | guó | country | 中国 | ~X + 国 = country: 中国, 英国
 外国 | wàiguó | foreign country | 他是外国人。 | ~外国人 = foreigner
 餐厅 | cāntīng | restaurant | 餐厅在哪儿？ | ~在 + place: 餐厅在哪儿？
 宿舍 | sùshè | dorm | 我的宿舍很好。 | ~在 + 宿舍 · 数 + 号 for room
 层 | céng | floor | 二层 | ~数 + 层: 二层 = 2nd floor
-店 | diàn | store / shop | 这个店很大。| new | ~这个 + 店 · 在 + 店
-北京 | Běijīng | Beijing | 我们去北京。| new | ~去 + 北京 (no 到)
+店 | diàn | store / shop | 这个店很大。| ~这个 + 店 · 在 + 店
+北京 | Běijīng | Beijing | 我们去北京。| ~去 + 北京 (no 到)
 [things/Numbers]
 零 | líng | zero | 零四号 | ~0 in the middle: 一百零一
 一 | yī | one | 我有一个哥哥。 | ~yī · tone → yí before 4th, yì before 1-3
@@ -116,56 +116,56 @@ window.VOCAB=`
 前 | qián | ago / in front | 两年前我去了中国。 | ~time + 前 = ago: 两年前
 天气 | tiānqì | weather | 今天天气很好。 | ~天气 + 很好
 [time/Dates & time]
-今年 | jīnnián | this year | 今年我二十岁。| new | ~time word before verb · 去年 last / 明年 next
-月 | yuè | month | 十二月我去北京。| new | ~数 + 月 (no 个) · 一个月 = one month long
-日 | rì | day (written date) | 今天是二零二六年十二月三日。| new | ~written 日 · spoken 号
-上午 | shàngwǔ | morning (AM) | 上午我有课。| new | ~before verb: 上午我…
-下午 | xiàwǔ | afternoon (PM) | 下午我去北京。| new | ~before verb: 下午我…
-晚上 | wǎnshang | evening | 晚上我吃面包。| new | ~before verb: 晚上我…
-上 | shàng | above / on / go up | 上午 / 上课 | new | ~上 = last/previous in 上个月 · opposite 下
-下 | xià | below / next / go down | 下午 / 下个月 | new | ~下 = next in 下个月
-星期 | xīngqī | week | 今天星期几？| new | ~星期 + 数 · 星期几 = what day
-生日 | shēngrì | birthday | 今天是我的生日。| new | ~过生日 = celebrate birthday
-星期一 | xīngqīyī | Monday | 星期一我有课。 | new | >week | ~星期 + 一二三四五六 · 天/日 for Sunday · 几 = which
+今年 | jīnnián | this year | 今年我二十岁。| ~time word before verb · 去年 last / 明年 next
+月 | yuè | month | 十二月我去北京。| ~数 + 月 (no 个) · 一个月 = one month long
+日 | rì | day (written date) | 今天是二零二六年十二月三日。| ~written 日 · spoken 号
+上午 | shàngwǔ | morning (AM) | 上午我有课。| ~before verb: 上午我…
+下午 | xiàwǔ | afternoon (PM) | 下午我去北京。| ~before verb: 下午我…
+晚上 | wǎnshang | evening | 晚上我吃面包。| ~before verb: 晚上我…
+上 | shàng | above / on / go up | 上午 / 上课 | ~上 = last/previous in 上个月 · opposite 下
+下 | xià | below / next / go down | 下午 / 下个月 | ~下 = next in 下个月
+星期 | xīngqī | week | 今天星期几？| ~星期 + 数 · 星期几 = what day
+生日 | shēngrì | birthday | 今天是我的生日。| ~过生日 = celebrate birthday
+星期一 | xīngqīyī | Monday | 星期一我有课。 | >week | ~星期 + 一二三四五六 · 天/日 for Sunday · 几 = which
 一号 | yī hào | the 1st | 今天一号。 | >cal | ~数 + 号 (spoken) · 日 written · 几号 = which date
 [time/Months]
-一月 | yīyuè | January | 今年一月我去北京。| new | >month | ~数 + 月 (no 个) · 几月 = which month
+一月 | yīyuè | January | 今年一月我去北京。| >month | ~数 + 月 (no 个) · 几月 = which month
 [time/Zodiac]
-鼠 | shǔ | rat | 我属鼠。| new | ~我属 + animal · 你属什么？
-牛 | niú | ox | 我属牛。| new
-虎 | hǔ | tiger | 我属虎。| new
-兔 | tù | rabbit | 我属兔。| new
-龙 | lóng | dragon | 我属龙。| new
-蛇 | shé | snake | 我属蛇。| new
-马 | mǎ | horse | 我属马。| new
-羊 | yáng | goat / sheep | 我属羊。| new
-猴 | hóu | monkey | 我属猴。| new
-鸡 | jī | rooster | 我属鸡。| new
-狗 | gǒu | dog | 我属狗。| new
-猪 | zhū | pig | 我属猪。| new
+鼠 | shǔ | rat | 我属鼠。| ~我属 + animal · 你属什么？
+牛 | niú | ox | 我属牛。
+虎 | hǔ | tiger | 我属虎。
+兔 | tù | rabbit | 我属兔。
+龙 | lóng | dragon | 我属龙。
+蛇 | shé | snake | 我属蛇。
+马 | mǎ | horse | 我属马。
+羊 | yáng | goat / sheep | 我属羊。
+猴 | hóu | monkey | 我属猴。
+鸡 | jī | rooster | 我属鸡。
+狗 | gǒu | dog | 我属狗。
+猪 | zhū | pig | 我属猪。
 
 [food/Drinks]
-茶 | chá | tea | 我喝茶。| new | ~喝 + 茶 · 一杯茶
-牛奶 | niúnǎi | milk | 我喝牛奶。| new | ~喝 + 牛奶 · 一杯牛奶
-啤酒 | píjiǔ | beer | 他喝啤酒。| new | ~喝 + 啤酒 · 一瓶啤酒
-红葡萄酒 | hóng pútáojiǔ | red wine | 我买一瓶红葡萄酒。| new | ~一瓶 + 红葡萄酒 · short: 红酒
-红酒 | hóngjiǔ | red wine | 我喝红酒。| new | ~short for 红葡萄酒
-雪碧 | Xuěbì | Sprite | 我要一瓶雪碧。| new | ~一瓶 + 雪碧
-可乐 | kělè | cola | 我喝可乐。| new | ~喝 + 可乐
-可口可乐 | Kěkǒu Kělè | Coca-Cola | 我要一瓶可口可乐。| new | ~一瓶 + brand
-百事可乐 | Bǎishì Kělè | Pepsi | 我喜欢百事可乐。| new | ~喜欢 + brand
+茶 | chá | tea | 我喝茶。| ~喝 + 茶 · 一杯茶
+牛奶 | niúnǎi | milk | 我喝牛奶。| ~喝 + 牛奶 · 一杯牛奶
+啤酒 | píjiǔ | beer | 他喝啤酒。| ~喝 + 啤酒 · 一瓶啤酒
+红葡萄酒 | hóng pútáojiǔ | red wine | 我买一瓶红葡萄酒。| ~一瓶 + 红葡萄酒 · short: 红酒
+红酒 | hóngjiǔ | red wine | 我喝红酒。| ~short for 红葡萄酒
+雪碧 | Xuěbì | Sprite | 我要一瓶雪碧。| ~一瓶 + 雪碧
+可乐 | kělè | cola | 我喝可乐。| ~喝 + 可乐
+可口可乐 | Kěkǒu Kělè | Coca-Cola | 我要一瓶可口可乐。| ~一瓶 + brand
+百事可乐 | Bǎishì Kělè | Pepsi | 我喜欢百事可乐。| ~喜欢 + brand
 咖啡 | kāfēi | coffee | 我喝咖啡。 | ~喝咖啡 · 一杯咖啡
 [food/Dishes]
-蛋糕 | dàngāo | cake | 我吃蛋糕。| new | ~吃 + food
-烤鸭 | kǎoyā | roast duck | 北京烤鸭很好吃。| new | ~吃 + 烤鸭
-寿面 | shòumiàn | longevity noodles | 生日我吃寿面。| new | ~吃 + 寿面
-面包 | miànbāo | bread | 我要一个面包。| new | ~一个 + 面包
-汉堡 | hànbǎo | hamburger | 我吃汉堡。| new | ~吃 + 汉堡
-热狗 | règǒu | hot dog | 我要一个热狗。| new | ~一个 + 热狗
-中餐 | zhōngcān | Chinese food | 我喜欢吃中餐。| new | ~中 = Chinese · 吃 + 中餐
-西餐 | xīcān | Western food | 我不吃西餐。| new | ~西 = Western
-米饭 | mǐfàn | rice | 我吃米饭。| new | ~吃 + 米饭
-葡萄 | pútáo | grapes | 我买葡萄。| new | ~买 + 葡萄
+蛋糕 | dàngāo | cake | 我吃蛋糕。| ~吃 + food
+烤鸭 | kǎoyā | roast duck | 北京烤鸭很好吃。| ~吃 + 烤鸭
+寿面 | shòumiàn | longevity noodles | 生日我吃寿面。| ~吃 + 寿面
+面包 | miànbāo | bread | 我要一个面包。| ~一个 + 面包
+汉堡 | hànbǎo | hamburger | 我吃汉堡。| ~吃 + 汉堡
+热狗 | règǒu | hot dog | 我要一个热狗。| ~一个 + 热狗
+中餐 | zhōngcān | Chinese food | 我喜欢吃中餐。| ~中 = Chinese · 吃 + 中餐
+西餐 | xīcān | Western food | 我不吃西餐。| ~西 = Western
+米饭 | mǐfàn | rice | 我吃米饭。| ~吃 + 米饭
+葡萄 | pútáo | grapes | 我买葡萄。| ~买 + 葡萄
 
 [subjects/Arts & humanities]
 美术 | měishù | fine arts | 我学习美术。 | ~学(习) + subject
@@ -212,16 +212,16 @@ window.VOCAB=`
 做 | zuò | to do / make | 我做咖啡。 | ~做 + noun
 工作 | gōngzuò | to work / job | 我爸爸工作很忙。 | ~verb & noun: 我工作 / 我的工作
 [verbs/Eat & buy]
-吃 | chī | to eat | 你吃什么？| new | ~吃 + food
-买 | mǎi | to buy | 我买一瓶红酒。| new | ~买 + 数 + measure + noun
+吃 | chī | to eat | 你吃什么？| ~吃 + food
+买 | mǎi | to buy | 我买一瓶红酒。| ~买 + 数 + measure + noun
 [verbs/Party & birth]
-过 | guò | to celebrate / spend (time) | 我们过生日。| new | ~过 + 生日 · verb + 过 = ever done
-参加 | cānjiā | to take part in | 我参加聚会。| new | ~参加 + event
-聚会 | jùhuì | get-together | 我们有一个聚会。| new | ~参加聚会 · 有 + 个 + 聚会
-祝贺 | zhùhè | to congratulate | 祝贺你！| new | ~祝贺 + person
-出生 | chūshēng | to be born | 我二零零五年出生。| new | ~year + 出生 · 出 = out
-出 | chū | out | 出生 / 出来 | new | ~出 + verb = out
-属 | shǔ | to belong to / zodiac | 我属龙。| new | ~属 + animal
+过 | guò | to celebrate / spend (time) | 我们过生日。| ~过 + 生日 · verb + 过 = ever done
+参加 | cānjiā | to take part in | 我参加聚会。| ~参加 + event
+聚会 | jùhuì | get-together | 我们有一个聚会。| ~参加聚会 · 有 + 个 + 聚会
+祝贺 | zhùhè | to congratulate | 祝贺你！| ~祝贺 + person
+出生 | chūshēng | to be born | 我二零零五年出生。| ~year + 出生 · 出 = out
+出 | chū | out | 出生 / 出来 | ~出 + verb = out
+属 | shǔ | to belong to / zodiac | 我属龙。| ~属 + animal
 
 [adj/State & feeling]
 好 | hǎo | good | 我很好。 | ~很好 · neg 不好 · 你好
@@ -240,10 +240,10 @@ window.VOCAB=`
 多 | duō | many / much | 我有很多朋友。 | ~很多 + noun · neg 不多
 少 | shǎo | few / less | 这儿的人很少。 | ~很少 · 人很少
 [adj/Happy & beautiful]
-快乐 | kuàilè | happy | 生日快乐！| new | ~fixed greeting: 生日快乐
-开心 | kāixīn | happy / joyful | 我很开心。| new | ~很 + 开心
-漂亮 | piàoliang | beautiful | 她很漂亮。| new | ~很 + 漂亮 (no 是)
-帅 | shuài | handsome | 他很帅。| new | ~很 + 帅
+快乐 | kuàilè | happy | 生日快乐！| ~fixed greeting: 生日快乐
+开心 | kāixīn | happy / joyful | 我很开心。| ~很 + 开心
+漂亮 | piàoliang | beautiful | 她很漂亮。| ~很 + 漂亮 (no 是)
+帅 | shuài | handsome | 他很帅。| ~很 + 帅
 
 [pron/Persons]
 你 | nǐ | you | 你好！ | ~你好 · 你们 = plural
@@ -263,14 +263,14 @@ window.VOCAB=`
 哪儿 | nǎr | where | 你在哪儿？ | ~在 + 哪儿
 怎么样 | zěnmeyàng | how is it | 咖啡怎么样？ | ~A 怎么样？
 什么时候 | shénme shíhou | when | 你什么时候去？ | ~before verb: 你什么时候去？
-几 | jǐ | how many (under 10) | 你有几个姐姐？ | new | ~几 + 个 + noun (<10)
+几 | jǐ | how many (under 10) | 你有几个姐姐？ | ~几 + 个 + noun (<10)
 多少 | duōshao | how many (10 or more) | 你们学院有多少学生？ | ~多少 + noun (≥10, no 个 needed)
-多大了 | duō dà le | how old (10+) | 你多大了？| new | ~多大 for 10+ · 了 = change
-几岁了 | jǐ suì le | how old (under 10) | 你几岁了？| new | ~几岁 for under 10
-几年 | jǐ nián | how many years / which year | 你学了几年汉语？| new | ~几 + 年 · date order: 年 → 月 → 号 → 星期
-几月 | jǐ yuè | which month | 你几月出生？| new | ~几 + 月
-几号 | jǐ hào | which date | 今天几号？| new | ~几 + 号 · answer: 三号
-星期几 | xīngqī jǐ | what day of the week | 今天星期几？| new | ~星期 + 几 (几 last)
+多大了 | duō dà le | how old (10+) | 你多大了？| ~多大 for 10+ · 了 = change
+几岁了 | jǐ suì le | how old (under 10) | 你几岁了？| ~几岁 for under 10
+几年 | jǐ nián | how many years / which year | 你学了几年汉语？| ~几 + 年 · date order: 年 → 月 → 号 → 星期
+几月 | jǐ yuè | which month | 你几月出生？| ~几 + 月
+几号 | jǐ hào | which date | 今天几号？| ~几 + 号 · answer: 三号
+星期几 | xīngqī jǐ | what day of the week | 今天星期几？| ~星期 + 几 (几 last)
 
 [other/Particles & linking]
 吗 | ma | question particle | 你好吗？ | ~statement + 吗？ · yes/no question
@@ -293,8 +293,8 @@ window.VOCAB=`
 真 | zhēn | really | 我爸爸真好。 | ~真 + adj
 当然 | dāngrán | of course | 我当然要喝咖啡。 | ~当然 + verb
 常常 | chángcháng | often | 我常常喝咖啡。 | ~before verb: 常常喝
-再 | zài | again (future) | 请再说一遍。| new | ~再 + verb: future repeat
-又…了 | yòu…le | again (already happened) | 他又来了。| new | ~又 + verb + 了: repeat in past
+再 | zài | again (future) | 请再说一遍。| ~再 + verb: future repeat
+又…了 | yòu…le | again (already happened) | 他又来了。| ~又 + verb + 了: repeat in past
 [other/Measure words]
 个 | gè | general measure word | 我有三个朋友。 | ~数 + 个 + noun (default measure)
 张 | zhāng | measure word (flat things) | 我有两张照片。 | ~数 + 张 + flat things: 两张照片
@@ -302,8 +302,8 @@ window.VOCAB=`
 口 | kǒu | measure word (family members) | 我家有五口人。 | ~数 + 口 + 人 (family)
 位 | wèi | measure word (people, polite) | 这位是王老师。 | ~数 + 位 + 人 (polite)
 遍 | biàn | measure word (times) | 请你说一遍。 | ~verb + 数 + 遍 (times)
-岁 | suì | years of age | 我二十岁。| new | ~数 + 岁 (no 个)
-瓶 | píng | bottle (measure) | 一瓶红酒 | new | ~数 + 瓶 + drink
+岁 | suì | years of age | 我二十岁。| ~数 + 岁 (no 个)
+瓶 | píng | bottle (measure) | 一瓶红酒 | ~数 + 瓶 + drink
 [other/Polite phrases]
 对不起 | duìbuqǐ | sorry | 对不起，我不知道。 | ~reply: 没关系
 没关系 | méi guānxi | it's okay | 没关系。 | ~reply to 对不起
