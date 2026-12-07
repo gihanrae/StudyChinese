@@ -28,6 +28,7 @@ window.VOCAB=`
 系主任 | xìzhǔrèn | department head | 王老师是系主任。 | ~surname + 系主任
 律师 | lǜshī | lawyer | 他是律师。 | ~A 是 + job
 工程师 | gōngchéngshī | engineer | 我爸爸是工程师。 | ~A 是 + job
+师傅 | shīfu | master / skilled worker | 师傅，你好！ | new | ~polite address for drivers, cooks, workers
 [people/Titles]
 先生 | xiānsheng | Mr. / sir | 王先生好。 | ~surname + 先生: 王先生
 小姐 | xiǎojiě | Miss | 王小姐是老师。 | ~surname + 小姐: 王小姐
@@ -78,6 +79,7 @@ window.VOCAB=`
 层 | céng | floor | 二层 | ~数 + 层: 二层 = 2nd floor
 店 | diàn | store / shop | 这个店很大。| ~这个 + 店 · 在 + 店
 北京 | Běijīng | Beijing | 我们去北京。| ~去 + 北京 (no 到)
+商场 | shāngchǎng | shopping mall / market | 我们去商场买书。 | new | ~去 + 商场 · 商 = commerce, 场 = place
 [things/Numbers]
 零 | líng | zero | 零四号 | ~0 in the middle: 一百零一
 一 | yī | one | 我有一个哥哥。 | ~yī · tone → yí before 4th, yì before 1-3
@@ -106,6 +108,13 @@ window.VOCAB=`
 电脑 | diànnǎo | computer | 我的电脑很好。 | ~一台电脑 (台 = measure)
 词典 | cídiǎn | dictionary | 这是我的词典。 | ~一本词典 (本 = measure)
 照片 | zhàopiàn | photo | 这张照片很好。 | ~一张照片 (张 = flat things)
+光盘 | guāngpán | CD / disc | 我有一张光盘。 | new | ~一张光盘 · 光 = light, 盘 = plate
+书 | shū | book | 我有两本书。 | new | ~数 + 本 + 书 (本 = measure)
+报纸 | bàozhǐ | newspaper | 爸爸看报纸。 | new | ~看 + 报纸 · 报 = report, 纸 = paper
+本子 | běnzi | notebook | 这是我的本子。 | new | ~一个本子 · 子 = noun suffix
+梁祝 | Liáng Zhù | Butterfly Lovers (violin concerto) | 我喜欢听梁祝。 | new | ~short for 梁山伯与祝英台
+钱 | qián | money | 这个多少钱？ | new | ~多少钱？· radical 钅 = metal
+人民币 | rénmínbì | RMB (People's currency) | 我有一百块人民币。 | new | ~人民 = people, 币 = currency
 
 [time/Days & weather]
 昨天 | zuótiān | yesterday | 昨天我喝咖啡了。 | ~time word before verb: 昨天我…
@@ -166,6 +175,9 @@ window.VOCAB=`
 西餐 | xīcān | Western food | 我不吃西餐。| ~西 = Western
 米饭 | mǐfàn | rice | 我吃米饭。| ~吃 + 米饭
 葡萄 | pútáo | grapes | 我买葡萄。| ~买 + 葡萄
+香蕉 | xiāngjiāo | banana | 我买一斤香蕉。 | new | ~一斤香蕉
+苹果 | píngguǒ | apple | 苹果很好吃。 | new | ~苹果 + 很好吃
+香蕉苹果 | xiāngjiāo píngguǒ | banana-flavoured apple | 我喜欢香蕉苹果。 | new | ~a variety of apple that tastes like banana
 
 [subjects/Arts & humanities]
 美术 | měishù | fine arts | 我学习美术。 | ~学(习) + subject
@@ -230,6 +242,8 @@ window.VOCAB=`
 晚 | wǎn | late | 对不起，我晚了。 | ~晚了: 了 = change
 有意思 | yǒu yìsi | interesting | 汉语很有意思。 | ~很有意思 · neg 没意思
 可爱 | kěài | cute | 我妹妹很可爱。 | ~很 + 可爱
+容易 | róngyì | easy | 汉语不容易。 | new | ~很 + 容易 · neg 不容易 · opp. 难
+有名 | yǒumíng | famous | 他很有名。 | new | ~很 + 有名 · 有 + 名 (name)
 [adj/Traits]
 男 | nán | male | 他是我男朋友。 | ~男朋友 · 男人
 女 | nǚ | female | 她是我女朋友。 | ~女朋友 · 女人
@@ -239,6 +253,7 @@ window.VOCAB=`
 小 | xiǎo | small / little | 我们学院很小。 | ~很 + 小
 多 | duō | many / much | 我有很多朋友。 | ~很多 + noun · neg 不多
 少 | shǎo | few / less | 这儿的人很少。 | ~很少 · 人很少
+贵 | guì | expensive | 这个苹果很贵。 | new | ~很 + 贵 · lower part 贝 = shell (old money)
 [adj/Happy & beautiful]
 快乐 | kuàilè | happy | 生日快乐！| ~fixed greeting: 生日快乐
 开心 | kāixīn | happy / joyful | 我很开心。| ~很 + 开心
@@ -256,6 +271,7 @@ window.VOCAB=`
 这 | zhè | this | 这是我爸爸。 | ~这是 + noun · 这 + 个 + noun
 那 | nà | that | 那是咖啡。 | ~那是 + noun · 那 + 个 + noun
 这儿 | zhèr | here | 我在这儿。 | ~在 + 这儿
+那儿 | nàr | there | 他在那儿。 | new | ~在 + 那儿 · pair 这儿 / 那儿
 [pron/Questions]
 哪 | nǎ | which | 你是哪国人？ | ~哪 + 国 + 人
 谁 | shéi | who | 他是谁？ | ~谁 stays where answer goes
@@ -271,6 +287,7 @@ window.VOCAB=`
 几月 | jǐ yuè | which month | 你几月出生？| ~几 + 月
 几号 | jǐ hào | which date | 今天几号？| ~几 + 号 · answer: 三号
 星期几 | xīngqī jǐ | what day of the week | 今天星期几？| ~星期 + 几 (几 last)
+怎么 | zěnme | how / why | 你怎么去？ / 你怎么这么忙？ | new | ~S + 怎么 + V + O = how · 怎么 + adj/adv = why (surprise)
 
 [other/Particles & linking]
 吗 | ma | question particle | 你好吗？ | ~statement + 吗？ · yes/no question
@@ -280,6 +297,7 @@ window.VOCAB=`
 的 | de | possessive | 我的朋友 | ~A 的 B · dropped for family & 我们
 们 | men | plural suffix | 我们是学生。 | ~人 + 们 · not after numbers
 和 | hé | and | 我和妹妹都是学生。 | ~A 和 B · nouns only
+跟…一起… | gēn…yìqǐ | together with… | 我跟朋友一起去商场。 | new | ~S + 跟 + person + 一起 + V
 [other/Degree & scope]
 很 | hěn | very | 我很忙。 | ~很 + adj · neutral "very"
 也 | yě | also | 我也很忙。 | ~subject + 也 + verb/adj
@@ -304,6 +322,12 @@ window.VOCAB=`
 遍 | biàn | measure word (times) | 请你说一遍。 | ~verb + 数 + 遍 (times)
 岁 | suì | years of age | 我二十岁。| ~数 + 岁 (no 个)
 瓶 | píng | bottle (measure) | 一瓶红酒 | ~数 + 瓶 + drink
+斤 | jīn | jin (500 g) | 一斤苹果多少钱？ | new | ~数 + 斤 + noun · 1 斤 = 500 g
+元 | yuán | yuan (written) | 十五元 | new | ~written · 1 元 = 1 RMB · spoken 块
+块 | kuài | kuai (spoken yuan) | 十五块钱 | new | ~spoken · 十五块 (钱) · 钱 optional
+角 | jiǎo | jiao (written, 0.1) | 五角 | new | ~written · 1/10 元 · spoken 毛
+毛 | máo | mao (spoken, 0.1) | 二十五块五毛 | new | ~spoken · 1/10 块
+分 | fēn | fen (0.01) | 三十八块五毛五分 | new | ~1/100 元 · written & spoken same
 [other/Polite phrases]
 对不起 | duìbuqǐ | sorry | 对不起，我不知道。 | ~reply: 没关系
 没关系 | méi guānxi | it's okay | 没关系。 | ~reply to 对不起
