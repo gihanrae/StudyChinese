@@ -52,6 +52,17 @@ body.tc .t1{color:hsl(212 62% var(--tl))}body.tc .t2{color:hsl(140 52% var(--tl)
 .d .p{font-size:clamp(18px,4.6vw,22px)}
 .d .w{color:var(--mut);margin-top:2px;font-size:clamp(13px,3.4vw,16px)}
 .d .w s{text-decoration:none;opacity:.5;margin:0 .35em}
+.rd{margin:6px 0 10px;line-height:1.55;max-width:760px}
+.rd .l,body.cp .l{display:inline;width:auto;padding:2px 1px;border-radius:4px}
+.rd .who,body.cp .who{display:none}
+.rd .t,body.cp .t{display:inline;font-size:clamp(17px,4.2vw,21px)}
+.rd .more,body.cp .more{display:none!important}
+body.cp .ch{display:block;max-width:760px}
+body.cp .l+.l:before{content:"";}
+.l.on{background:color-mix(in srgb,var(--ln) 70%,transparent)}
+#pn{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--bg);border-top:1px solid var(--ln);padding:8px 14px calc(8px + env(safe-area-inset-bottom,0px));display:none;text-align:left}
+#pn.show{display:block}
+#pn .py{font-size:15px}#pn .en{font-size:14px}
 </style>
 </head>
 <body>
@@ -154,6 +165,57 @@ body.tc .t1{color:hsl(212 62% var(--tl))}body.tc .t2{color:hsl(140 52% var(--tl)
 林娜 | 我知道。你是我的男朋友吗? | Wǒ zhīdào. Nǐ shì wǒ de nánpéngyou ma? | I know. Will you be my boyfriend?
 力波 | 是!太高兴了!你什么时候有时间? | Shì! Tài gāoxìng le! Nǐ shénme shíhou yǒu shíjiān? | Yes! So happy! When are you free?
 林娜 | 明天、今天、现在……都有! | Míngtiān, jīntiān, xiànzài... dōu yǒu! | Tomorrow, today, now... all of them!
+[五 · 生日,聚会]
+旁白 | 今天是林娜的生日。今年她二十岁。 | Jīntiān shì Lín Nà de shēngrì. Jīnnián tā èrshí suì. | Today is Lin Na's birthday. This year she is twenty.
+力波 | 生日快乐!祝贺你!你多大了? | Shēngrì kuàilè! Zhùhè nǐ! Nǐ duō dà le? | Happy birthday! Congratulations! How old are you?
+林娜 | 我二十岁。我二零零六年出生,我属狗。 | Wǒ èrshí suì. Wǒ èr líng líng liù nián chūshēng, wǒ shǔ gǒu. | I'm twenty. I was born in 2006; I'm a Dog.
+力波 | 今天几月几号?星期几? | Jīntiān jǐ yuè jǐ hào? Xīngqī jǐ? | What's the date today? What day is it?
+林娜 | 今天十二月三号,星期四。星期六下午有我的生日聚会,你参加吗? | Jīntiān shí'èr yuè sān hào, xīngqīsì. Xīngqīliù xiàwǔ yǒu wǒ de shēngrì jùhuì, nǐ cānjiā ma? | Today is December 3rd, Thursday. Saturday afternoon is my birthday party; will you come?
+力波 | 当然参加!我买蛋糕和一瓶红酒。 | Dāngrán cānjiā! Wǒ mǎi dàngāo hé yì píng hóngjiǔ. | Of course! I'll buy a cake and a bottle of red wine.
+林娜 | 我们在北京烤鸭店过生日。我要吃寿面,你吃什么? | Wǒmen zài Běijīng kǎoyā diàn guò shēngrì. Wǒ yào chī shòumiàn, nǐ chī shénme? | We'll celebrate at the Beijing roast duck restaurant. I want longevity noodles; what will you eat?
+力波 | 我吃烤鸭和米饭,喝可乐。你喝茶吗? | Wǒ chī kǎoyā hé mǐfàn, hē kělè. Nǐ hē chá ma? | I'll eat roast duck and rice, and drink cola. Do you drink tea?
+林娜 | 我喝茶,也喝牛奶。 | Wǒ hē chá, yě hē niúnǎi. | I drink tea, and milk too.
+[六 · 星期天,商场]
+旁白 | 星期天上午,林娜跟力波一起去商场买东西。 | Xīngqītiān shàngwǔ, Lín Nà gēn Lìbō yìqǐ qù shāngchǎng mǎi dōngxi. | Sunday morning, Lin Na goes with Libo to the mall to buy things.
+林娜 | 那儿有一个书店。我们去书店。 | Nàr yǒu yí gè shūdiàn. Wǒmen qù shūdiàn. | There's a bookstore over there. Let's go there.
+林娜 | 我要一个本子和一支笔。我的钱不多。 | Wǒ yào yí gè běnzi hé yì zhī bǐ. Wǒ de qián bù duō. | I want a notebook and a pen. I don't have much money.
+售货员 | 您好!书店卖书、报纸、光盘。您要什么? | Nín hǎo! Shūdiàn mài shū, bàozhǐ, guāngpán. Nín yào shénme? | Hello! The bookstore sells books, newspapers and CDs. What would you like?
+力波 | 一份报纸多少钱? | Yí fèn bàozhǐ duōshao qián? | How much is a newspaper?
+售货员 | 一份报纸三块五毛。 | Yí fèn bàozhǐ sān kuài wǔ máo. | A newspaper is 3.50 yuan.
+力波 | 这本书很有名吗? | Zhè běn shū hěn yǒumíng ma? | Is this book very famous?
+售货员 | 很有名。这是有名作家的书,二十五元五角。 | Hěn yǒumíng. Zhè shì yǒumíng zuòjiā de shū, èrshíwǔ yuán wǔ jiǎo. | Very. It's a book by a famous writer, 25.50 yuan.
+力波 | 太贵了!汉语不容易,书不便宜。 | Tài guì le! Hànyǔ bù róngyì, shū bù piányi. | Too expensive! Chinese isn't easy, and books aren't cheap.
+售货员 | 那本书很便宜,十五块。 | Nà běn shū hěn piányi, shíwǔ kuài. | That book is cheap, 15 yuan.
+力波 | 好,我买书和报纸。一共多少钱? | Hǎo, wǒ mǎi shū hé bàozhǐ. Yígòng duōshao qián? | OK, I'll buy the book and a newspaper. How much altogether?
+售货员 | 十五块加三块五毛,一共十八块五毛。 | Shíwǔ kuài jiā sān kuài wǔ máo, yígòng shíbā kuài wǔ máo. | 15 plus 3.50, 18.50 altogether.
+力波 | 我给您一百块人民币。 | Wǒ gěi nín yì bǎi kuài rénmínbì. | I give you 100 yuan in RMB.
+售货员 | 我找您八十一块五毛。 | Wǒ zhǎo nín bāshíyī kuài wǔ máo. | Here's 81.50 in change.
+林娜 | 笔十块,本子二十八块五毛五分,一共三十八块五毛五分。 | Bǐ shí kuài, běnzi èrshíbā kuài wǔ máo wǔ fēn, yígòng sānshíbā kuài wǔ máo wǔ fēn. | The pen is 10, the notebook 28.55, altogether 38.55.
+力波 | 我送你一张光盘,梁祝。 | Wǒ sòng nǐ yì zhāng guāngpán, Liáng Zhù. | I'll give you a CD as a gift: Butterfly Lovers.
+林娜 | 谢谢!我喜欢梁祝。 | Xièxie! Wǒ xǐhuan Liáng Zhù. | Thanks! I like Butterfly Lovers.
+旁白 | 商场那儿有一个师傅卖香蕉和苹果。他们去买。 | Shāngchǎng nàr yǒu yí gè shīfu mài xiāngjiāo hé píngguǒ. Tāmen qù mǎi. | A vendor at the mall sells bananas and apples. They go to buy some.
+力波 | 师傅,香蕉多少钱一斤? | Shīfu, xiāngjiāo duōshao qián yì jīn? | Sir, how much is a jin of bananas?
+师傅 | 香蕉五块一斤。这是香蕉苹果,八块一斤。 | Xiāngjiāo wǔ kuài yì jīn. Zhè shì xiāngjiāo píngguǒ, bā kuài yì jīn. | Bananas are 5 a jin. These are banana apples, 8 a jin.
+林娜 | 您给我两斤香蕉苹果,三斤葡萄。 | Nín gěi wǒ liǎng jīn xiāngjiāo píngguǒ, sān jīn pútáo. | Please give me two jin of banana apples and three jin of grapes.
+师傅 | 好!我送您一个苹果。 | Hǎo! Wǒ sòng nín yí gè píngguǒ. | OK! I'll give you an apple as a gift.
+力波 | 下午我们去公园,也去体育馆。我喜欢中国功夫。 | Xiàwǔ wǒmen qù gōngyuán, yě qù tǐyùguǎn. Wǒ xǐhuan Zhōngguó gōngfu. | This afternoon we'll go to the park and the gym. I like Chinese kung fu.
+[阅读 · 商场和书店]
+读 | 马大为星期天常常跟林娜去小商场。 | Mǎ Dàwéi xīngqītiān chángcháng gēn Lín Nà qù xiǎo shāngchǎng. | Ma Dawei often goes to the small mall with Lin Na on Sundays.
+读 | 今天他去一个大商场,商场里东西很多。 | Jīntiān tā qù yí gè dà shāngchǎng, shāngchǎng lǐ dōngxi hěn duō. | Today he goes to a big mall; there are lots of things in it.
+读 | 他在那儿买音乐光盘,王小云也在。 | Tā zài nàr mǎi yīnyuè guāngpán, Wáng Xiǎoyún yě zài. | He buys music CDs there; Wang Xiaoyun is there too.
+读 | 马大为喜欢中国音乐。 | Mǎ Dàwéi xǐhuan Zhōngguó yīnyuè. | Ma Dawei likes Chinese music.
+读 | 他问王小云什么音乐光盘好,王小云说《梁祝》很有名,外国朋友也喜欢。 | Tā wèn Wáng Xiǎoyún shénme yīnyuè guāngpán hǎo, Wáng Xiǎoyún shuō «Liáng Zhù» hěn yǒumíng, wàiguó péngyou yě xǐhuan. | He asks Wang Xiaoyun which music CD is good; she says Butterfly Lovers is very famous and foreign friends like it too.
+读 | 马大为很高兴。 | Mǎ Dàwéi hěn gāoxìng. | Ma Dawei is very happy.
+读 | 他说:“好,我买这张光盘。” | Tā shuō: “Hǎo, wǒ mǎi zhè zhāng guāngpán.” | He says: "OK, I'll buy this CD."
+读 | 马大为还要买书和报纸,这个商场不卖书,也不卖报纸。 | Mǎ Dàwéi hái yào mǎi shū hé bàozhǐ, zhège shāngchǎng bú mài shū, yě bú mài bàozhǐ. | Ma Dawei also wants to buy books and newspapers, but this mall sells neither books nor newspapers.
+读 | 他跟王小云去买本子。 | Tā gēn Wáng Xiǎoyún qù mǎi běnzi. | He goes with Wang Xiaoyun to buy notebooks.
+¶
+读 | 马大为还常常去书店。 | Mǎ Dàwéi hái chángcháng qù shūdiàn. | Ma Dawei also often goes to the bookstore.
+读 | 那个书店也很大,书很多。 | Nàge shūdiàn yě hěn dà, shū hěn duō. | That bookstore is big too, with lots of books.
+读 | 他在书店买书,也看书。 | Tā zài shūdiàn mǎi shū, yě kàn shū. | He buys books at the bookstore, and also reads them.
+读 | 中国的书不贵。 | Zhōngguó de shū bú guì. | Chinese books aren't expensive.
+读 | 下月二十号是他弟弟的生日。 | Xiàyuè èrshí hào shì tā dìdi de shēngrì. | Next month the 20th is his younger brother's birthday.
+读 | 他弟弟喜欢中国功夫,他要送弟弟一本《中国功夫》。 | Tā dìdi xǐhuan Zhōngguó gōngfu, tā yào sòng dìdi yì běn «Zhōngguó Gōngfu». | His brother likes Chinese kung fu; he wants to give him a copy of "Chinese Kung Fu".
 @@
 我是 ___。 | 学生 · 老师 · 医生 · 记者 · 教授
 你是哪国人?我是 ___ 人。 | 中国 · 英国 · 加拿大 · 美国 · 法国 · 德国 · 俄罗斯 · 日本
@@ -171,26 +233,23 @@ ___ 天气怎么样? | 昨天 · 今天 · 明天
 请 ___ 一下。 | 介绍 · 看 · 说
 请 ___。 | 坐 · 进来 · 看
 你是 ___ 吗? | 张教授 · 陈先生 · 杨小姐 · 王小云 · 马大为 · 宋华 · 陆雨平
-[五 · 生日,聚会]
-旁白 | 今天是林娜的生日。今年她二十岁。 | Jīntiān shì Lín Nà de shēngrì. Jīnnián tā èrshí suì. | Today is Lin Na's birthday. This year she is twenty.
-力波 | 生日快乐!祝贺你!你多大了? | Shēngrì kuàilè! Zhùhè nǐ! Nǐ duō dà le? | Happy birthday! Congratulations! How old are you?
-林娜 | 我二十岁。我二零零六年出生,我属狗。 | Wǒ èrshí suì. Wǒ èr líng líng liù nián chūshēng, wǒ shǔ gǒu. | I'm twenty. I was born in 2006; I'm a Dog.
-力波 | 今天几月几号?星期几? | Jīntiān jǐ yuè jǐ hào? Xīngqī jǐ? | What's the date today? What day is it?
-林娜 | 今天十二月三号,星期四。星期六下午有我的生日聚会,你参加吗? | Jīntiān shí'èr yuè sān hào, xīngqīsì. Xīngqīliù xiàwǔ yǒu wǒ de shēngrì jùhuì, nǐ cānjiā ma? | Today is December 3rd, Thursday. Saturday afternoon is my birthday party; will you come?
-力波 | 当然参加!我买蛋糕和一瓶红酒。 | Dāngrán cānjiā! Wǒ mǎi dàngāo hé yì píng hóngjiǔ. | Of course! I'll buy a cake and a bottle of red wine.
-林娜 | 我们在北京烤鸭店过生日。我要吃寿面,你吃什么? | Wǒmen zài Běijīng kǎoyā diàn guò shēngrì. Wǒ yào chī shòumiàn, nǐ chī shénme? | We'll celebrate at the Beijing roast duck restaurant. I want longevity noodles; what will you eat?
-力波 | 我吃烤鸭和米饭,喝可乐。你喝茶吗? | Wǒ chī kǎoyā hé mǐfàn, hē kělè. Nǐ hē chá ma? | I'll eat roast duck and rice, and drink cola. Do you drink tea?
-林娜 | 我喝茶,也喝牛奶。 | Wǒ hē chá, yě hē niúnǎi. | I drink tea, and milk too.
+我买一___。 | 本书 · 支笔 · 份报纸 · 斤苹果 · 斤葡萄
+您给我 ___。 | 三斤葡萄 · 两本书 · 一支笔
+我送您 ___。 | 一个苹果 · 一张光盘 · 一本书
+我找您 ___。 | 五块钱 · 十五块 · 八十一块五毛
+___ 多少钱一斤? | 香蕉 · 苹果 · 葡萄
 </script>
 
 <div class="bar">
   <a href="index.html">&larr; Words</a>
   <span class="sp"></span>
   <button id="tn" aria-pressed="true" title="Color pinyin by tone">Tones</button>
+  <button id="cp" aria-pressed="false" title="Run lines together like a reading text">Compact</button>
   <button id="all" aria-pressed="false" title="Show or hide every pinyin and meaning">Show all</button>
 </div>
 
 <main id="m"></main>
+<div id="pn"></div>
 
 <script>
 (function(){
@@ -212,12 +271,13 @@ function tonify(s){var f=document.createDocumentFragment(),last=0,m;SYL.lastInde
 /* build page */
 var raw=$('#story').textContent.split('\n'),m=$('#m'),sec=null,inDrills=false;
 var h1=el('h1','zh','林娜和丁力波');m.appendChild(h1);m.appendChild(el('p','sub','Lín Nà hé Dīng Lìbō · tap a line to show pinyin and meaning'));
-var box=m;
+var box=m,rdOn=false,sect=null,pn=$('#pn'),cur=null;
 raw.forEach(function(ln){
   ln=ln.trim();if(!ln)return;
   if(ln==='@@'){inDrills=true;m.appendChild(el('h2',null,'句型替换 · PATTERN DRILLS'));box=el('section','ch');m.appendChild(box);return}
   var h=ln.match(/^\[(.+)\]$/);
-  if(h){m.appendChild(el('h2',null,h[1]));box=el('section','ch');m.appendChild(box);return}
+  if(h){m.appendChild(el('h2',null,h[1]));rdOn=/^阅读/.test(h[1]);box=el('section','ch');m.appendChild(box);if(rdOn){sect=box;box=el('p','rd');sect.appendChild(box)}return}
+  if(ln==='¶'&&rdOn){box=el('p','rd');sect.appendChild(box);return}
   var c=ln.split('|').map(function(x){return x.trim()});
   if(inDrills){
     var d=el('div','d'),p=el('div','p zh',c[0]),w=el('div','w zh');
@@ -230,11 +290,17 @@ raw.forEach(function(ln){
   var more=el('span','more'),inner=el('span'),py=el('span','py');
   py.appendChild(tonify(c[2]));inner.appendChild(py);inner.appendChild(el('span','en',c[3]));more.appendChild(inner);b.appendChild(more);
   b.addEventListener('click',function(){
-    if(String(getSelection()))return; /* let people select text without toggling */
+    if(String(getSelection()))return;
+    if(document.body.classList.contains('cp')||rdOn_(b)){if(cur)cur.classList.remove('on');if(cur===b){cur=null;pn.className='';return}cur=b;b.classList.add('on');pn.textContent='';var q=el('span','py');q.appendChild(tonify(c[2]));pn.appendChild(q);pn.appendChild(el('span','en',c[3]));pn.className='show';return} /* let people select text without toggling */
     b.setAttribute('aria-expanded',b.getAttribute('aria-expanded')==='true'?'false':'true')});
   box.appendChild(b);
 });
 
+function rdOn_(b){return !!b.closest('.rd')}
+pn.addEventListener('click',function(){pn.className='';if(cur){cur.classList.remove('on');cur=null}});
+var cp=$('#cp');function setCp(v){document.body.classList.toggle('cp',v);cp.setAttribute('aria-pressed',v?'true':'false');sset('mv_cp',v?'1':'0');pn.className='';if(cur){cur.classList.remove('on');cur=null}}
+cp.addEventListener('click',function(){setCp(!document.body.classList.contains('cp'))});
+setCp(sget('mv_cp')==='1');
 /* show all */
 var all=$('#all');
 all.addEventListener('click',function(){var v=all.getAttribute('aria-pressed')!=='true';

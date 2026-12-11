@@ -29,8 +29,11 @@ window.VOCAB=`
 律师 | lǜshī | lawyer | 他是律师。 | ~A 是 + job
 工程师 | gōngchéngshī | engineer | 我爸爸是工程师。 | ~A 是 + job
 师傅 | shīfu | master / skilled worker | 师傅，你好！ | new | ~polite address for drivers, cooks, workers
+售货员 | shòuhuòyuán | shop assistant | 售货员是我朋友。 | new | ~A 是 + job · 售货 = sell goods, 员 = staff
+作家 | zuòjiā | writer | 他是作家。 | new | ~A 是 + job · 作 = make, 家 = expert
 [people/Titles]
 先生 | xiānsheng | Mr. / sir | 王先生好。 | ~surname + 先生: 王先生
+朋友 | péngyou | friend | 他是我朋友。 | new | ~我朋友 · 外国朋友 · 男朋友/女朋友
 小姐 | xiǎojiě | Miss | 王小姐是老师。 | ~surname + 小姐: 王小姐
 人 | rén | person | 他是好人。 | ~country + 人 = nationality: 中国人 · 数 + 个 + 人
 [people/Countries]
@@ -71,6 +74,7 @@ window.VOCAB=`
 文化 | wénhuà | culture | 我也要学中国文化。 | ~中国文化 · subject noun
 京剧 | jīngjù | Beijing opera | 我要看京剧。 | ~看/喜欢 + 京剧
 课 | kè | class / lesson | 我下午有课。| ~有课 · 上课 = attend class
+功夫 | gōngfu | kung fu | 我喜欢中国功夫。 | new | ~中国功夫 · also = skill/effort
 [things/Places]
 国 | guó | country | 中国 | ~X + 国 = country: 中国, 英国
 外国 | wàiguó | foreign country | 他是外国人。 | ~外国人 = foreigner
@@ -80,6 +84,10 @@ window.VOCAB=`
 店 | diàn | store / shop | 这个店很大。| ~这个 + 店 · 在 + 店
 北京 | Běijīng | Beijing | 我们去北京。| ~去 + 北京 (no 到)
 商场 | shāngchǎng | shopping mall / market | 我们去商场买书。 | new | ~去 + 商场 · 商 = commerce, 场 = place
+里 | lǐ | inside | 商场里东西很多。 | new | ~place + 里 = inside: 商场里 · 书店里
+书店 | shūdiàn | bookstore | 我们去书店买书。 | new | ~去 + 书店 · 书 + 店
+体育馆 | tǐyùguǎn | gymnasium / sports hall | 体育馆很大。 | new | ~bigger than a gym · 体育 = sports, 馆 = hall
+公园 | gōngyuán | park | 我们在公园。 | new | ~在 + 公园 · 去 + 公园
 [things/Numbers]
 零 | líng | zero | 零四号 | ~0 in the middle: 一百零一
 一 | yī | one | 我有一个哥哥。 | ~yī · tone → yí before 4th, yì before 1-3
@@ -114,6 +122,8 @@ window.VOCAB=`
 本子 | běnzi | notebook | 这是我的本子。 | new | ~一个本子 · 子 = noun suffix
 梁祝 | Liáng Zhù | Butterfly Lovers (violin concerto) | 我喜欢听梁祝。 | new | ~short for 梁山伯与祝英台
 钱 | qián | money | 这个多少钱？ | new | ~多少钱？· radical 钅 = metal
+笔 | bǐ | pen / writing tool | 我有一支笔。 | new | ~一支笔 (支 = stick-like) · radical 竹 = bamboo
+东西 | dōngxi | things / stuff | 我买东西。 | new | ~买东西 = go shopping · 东 east + 西 west
 人民币 | rénmínbì | RMB (People's currency) | 我有一百块人民币。 | new | ~人民 = people, 币 = currency
 
 [time/Days & weather]
@@ -127,6 +137,7 @@ window.VOCAB=`
 [time/Dates & time]
 今年 | jīnnián | this year | 今年我二十岁。| ~time word before verb · 去年 last / 明年 next
 月 | yuè | month | 十二月我去北京。| ~数 + 月 (no 个) · 一个月 = one month long
+下月 | xiàyuè | next month | 下月二十号是我的生日。 | new | ~time word before verb · 上月 last month
 日 | rì | day (written date) | 今天是二零二六年十二月三日。| ~written 日 · spoken 号
 上午 | shàngwǔ | morning (AM) | 上午我有课。| ~before verb: 上午我…
 下午 | xiàwǔ | afternoon (PM) | 下午我去北京。| ~before verb: 下午我…
@@ -199,11 +210,12 @@ window.VOCAB=`
 要 | yào | want | 我要咖啡。 | ~要 + noun / verb
 [verbs/Study & know]
 学习 | xuéxí | study | 我学习汉语。 | ~学习 + noun
-教 | jiāo | teach | 陈教授教了我汉语。 | ~教 + person + subject: 教我汉语
+教 | jiāo | teach | 王老师教学生汉语。 | ~S + 教 + O1 + O2 · double object
 选修 | xuǎnxiū | to take as an elective | 我选修了历史。 | ~选修 + subject · 了 for done
 开学 | kāixué | school opens | 他明天开学。 | ~time + 开学
 知道 | zhīdào | know (a fact) | 我知道。 | ~知道 + clause · neg 不知道
 [verbs/Meet & talk]
+问 | wèn | to ask | 他问王小云什么光盘好。 | new | ~问 + person + question
 认识 | rènshi | know (a person) | 认识你很高兴。 | ~认识 + person
 介绍 | jièshào | to introduce | 我介绍我爸爸。 | ~介绍 + 一下 · 介绍 A 给 B
 叫 | jiào | to be called | 我叫大为。 | ~我叫 + name
@@ -226,6 +238,10 @@ window.VOCAB=`
 [verbs/Eat & buy]
 吃 | chī | to eat | 你吃什么？| ~吃 + food
 买 | mǎi | to buy | 我买一瓶红酒。| ~买 + 数 + measure + noun
+卖 | mài | to sell | 书店卖报纸。 | new | ~买 buy (mǎi 3rd) vs 卖 sell (mài 4th)
+送 | sòng | to give (as a gift) | 我送您一个苹果。 | new | ~S + 送 + O1 + O2 · double object
+给 | gěi | to give | 您给我三斤葡萄。 | new | ~S + 给 + O1 + O2 · double object
+找 | zhǎo | to give change / look for | 我找您五块钱。 | new | ~S + 找 + O1 + O2 · 找(钱) = give change
 [verbs/Party & birth]
 过 | guò | to celebrate / spend (time) | 我们过生日。| ~过 + 生日 · verb + 过 = ever done
 参加 | cānjiā | to take part in | 我参加聚会。| ~参加 + event
@@ -254,6 +270,7 @@ window.VOCAB=`
 多 | duō | many / much | 我有很多朋友。 | ~很多 + noun · neg 不多
 少 | shǎo | few / less | 这儿的人很少。 | ~很少 · 人很少
 贵 | guì | expensive | 这个苹果很贵。 | new | ~很 + 贵 · lower part 贝 = shell (old money)
+便宜 | piányi | cheap | 这个苹果很便宜。 | new | ~很 + 便宜 · opp. 贵
 [adj/Happy & beautiful]
 快乐 | kuàilè | happy | 生日快乐！| ~fixed greeting: 生日快乐
 开心 | kāixīn | happy / joyful | 我很开心。| ~很 + 开心
@@ -322,7 +339,10 @@ window.VOCAB=`
 遍 | biàn | measure word (times) | 请你说一遍。 | ~verb + 数 + 遍 (times)
 岁 | suì | years of age | 我二十岁。| ~数 + 岁 (no 个)
 瓶 | píng | bottle (measure) | 一瓶红酒 | ~数 + 瓶 + drink
-斤 | jīn | jin (500 g) | 一斤苹果多少钱？ | new | ~数 + 斤 + noun · 1 斤 = 500 g
+斤 | jīn | jin (500 g) | 一斤苹果多少钱？ | new | ~一斤 + N + 多少钱？/ N + 多少钱一斤？· 1 斤 = 500 g
+本 | běn | measure word (books) | 我有两本书。 | new | ~数 + 本 + 书 / 本子 · 本 also = root
+支 | zhī | measure word (stick-like) | 我有两支笔。 | new | ~数 + 支 + 笔 · long thin things
+份 | fèn | measure word (copies, sets) | 我买一份报纸。 | new | ~数 + 份 + newspaper / publication
 元 | yuán | yuan (written) | 十五元 | new | ~written · 1 元 = 1 RMB · spoken 块
 块 | kuài | kuai (spoken yuan) | 十五块钱 | new | ~spoken · 十五块 (钱) · 钱 optional
 角 | jiǎo | jiao (written, 0.1) | 五角 | new | ~written · 1/10 元 · spoken 毛
