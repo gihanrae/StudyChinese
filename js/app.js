@@ -311,8 +311,47 @@ function setS(c,s){c.dataset.s=s;showTip(c,s);c.classList.remove('pop');void c.o
 function setNew(it,v){it.nw=!!v;it.el.classList.toggle('nw',it.nw);
  if(it.u){added.forEach(function(r){if(kOf(r)===it.k)r.nw=it.nw});sset('mv_add',JSON.stringify(added))}else{ED.nw[it.k]=it.nw?1:0;saveEd()}}
 function count(c){var t=c._it;t.n++;saveN();heat(t)}
-function openSet(k){var S=(window.SETS||{})[k];if(!S)return;var o=$('#sp');if(!o){o=mkEl('div','sp2');o.id='sp';o.innerHTML='<div class="sb"><div class="sgd"></div></div>';document.body.appendChild(o);o.addEventListener('click',function(){o.hidden=true});document.addEventListener('keydown',function(e){if(e.key==='Escape')o.hidden=true})}
- var g=o.querySelector('.sgd');g.textContent='';g.style.gridTemplateColumns='repeat('+S.c+',1fr)';
+/* interactive clock (clock set popup) */
+var CK=null,CD0='零一二三四五六七八九',CP=['líng','yī','èr','sān','sì','wǔ','liù','qī','bā','jiǔ'];
+function nz(n,two){if(n<10)return two&&n===2?['两','liǎng']:[CD0[n],CP[n]];var t=Math.floor(n/10),u=n%10,h='',p='';if(t>1){h+=CD0[t];p+=CP[t]}h+='十';p+='shí';if(u){h+=CD0[u];p+=CP[u]}return [h,p]}
+function ckRead(t,pm){var h=Math.floor(t/60)%12||12,m=t%60,h1=h%12+1;
+ var H=function(x){var a=nz(x,true);return [a[0]+'点',a[1]+' diǎn']},M=function(x){var a=nz(x,false);return [a[0]+'分',a[1]+' fēn']};
+ var hh=H(h),H1=H(h1),main,alt=[];
+ if(m===0)main=hh;
+ else if(m===15){main=[hh[0]+'一刻',hh[1]+' yí kè'];alt.push([hh[0]+M(15)[0],hh[1]+' '+M(15)[1]])}
+ else if(m===30)main=[hh[0]+'半',hh[1]+' bàn'];
+ else if(m===45){main=[hh[0]+'三刻',hh[1]+' sān kè'];alt.push([hh[0]+M(45)[0],hh[1]+' '+M(45)[1]]);alt.push(['差一刻'+H1[0],'chà yí kè '+H1[1]])}
+ else if(m<10)main=[hh[0]+'零'+M(m)[0],hh[1]+' líng '+M(m)[1]];
+ else main=[hh[0]+M(m)[0],hh[1]+' '+M(m)[1]];
+ if(m>45)alt.push(['差'+M(60-m)[0]+H1[0],'chà '+M(60-m)[1]+' '+H1[1]]);
+ var pf=pm?['下午','xiàwǔ ']:['上午','shàngwǔ '];
+ return {main:[pf[0]+main[0],pf[1]+main[1]],alt:alt,dig:h+':'+(m<10?'0':'')+m+(pm?' PM':' AM')}}
+function clockW(){if(!CK){var d=new Date();CK={t:(d.getHours()%12)*60+d.getMinutes(),pm:d.getHours()>=12?1:0}}
+ var w=mkEl('div','ckw'),i,ns='';
+ for(i=0;i<60;i++){var a=i*6*Math.PI/180,r1=i%5?88:84,x=Math.sin(a),y=-Math.cos(a);ns+='<line class="ckt" x1="'+(100+x*r1).toFixed(1)+'" y1="'+(100+y*r1).toFixed(1)+'" x2="'+(100+x*92).toFixed(1)+'" y2="'+(100+y*92).toFixed(1)+'"/>'}
+ var N='十二,一,二,三,四,五,六,七,八,九,十,十一'.split(',');
+ for(i=0;i<12;i++){var b=i*30*Math.PI/180;ns+='<text class="ckn" x="'+(100+Math.sin(b)*70).toFixed(1)+'" y="'+(100-Math.cos(b)*70+4).toFixed(1)+'">'+N[i]+'</text>'}
+ w.innerHTML='<svg viewBox="0 0 200 200"><circle class="ckf" cx="100" cy="100" r="96"/>'+ns+'<line class="ckh" id="ckH" x1="100" y1="100" x2="100" y2="58"/><line class="ckm" id="ckM" x1="100" y1="100" x2="100" y2="28"/><circle class="ckc" cx="100" cy="100" r="4"/></svg><div class="ckr"><div class="ckz"></div><div class="cky"></div><div class="cke"></div><div class="cka"></div></div><div class="ckb"><button type="button" class="ckp"></button><button type="button" class="ckn2">现在 now</button></div>';
+ var sv=w.querySelector('svg'),hH=w.querySelector('#ckH'),hM=w.querySelector('#ckM'),z=w.querySelector('.ckz'),y=w.querySelector('.cky'),e=w.querySelector('.cke'),al=w.querySelector('.cka'),pb=w.querySelector('.ckp');
+ function rot(el,deg){el.setAttribute('transform','rotate('+deg+' 100 100)')}
+ function draw(){var r=ckRead(CK.t,CK.pm);rot(hH,CK.t/720*360);rot(hM,(CK.t%60)*6);z.textContent=r.main[0];y.textContent='';y.appendChild(tonify(r.main[1]));e.textContent=r.dig;al.textContent='';
+  r.alt.forEach(function(a){var d=mkEl('div','ckl'),b=mkEl('b','');b.textContent=a[0];d.appendChild(b);var q=mkEl('span','');q.appendChild(tonify(a[1]));d.appendChild(q);al.appendChild(d)});pb.textContent=CK.pm?'下午 PM':'上午 AM'}
+ var mode=0;
+ function ang(ev){var R=sv.getBoundingClientRect(),k=200/R.width,dx=(ev.clientX-R.left)*k-100,dy=(ev.clientY-R.top)*k-100,a=Math.atan2(dx,-dy)*180/Math.PI;return {a:(a+360)%360,x:dx,y:dy}}
+ function tip(deg,len){var r=deg*Math.PI/180;return {x:Math.sin(r)*len,y:-Math.cos(r)*len}}
+ sv.addEventListener('pointerdown',function(ev){var p=ang(ev),th=tip(CK.t/2,42),tm=tip((CK.t%60)*6,72);
+  var dh=Math.hypot(p.x-th.x,p.y-th.y),dm=Math.hypot(p.x-tm.x,p.y-tm.y);mode=(dm<=dh||Math.hypot(p.x,p.y)>56)?2:1;sv.setPointerCapture(ev.pointerId);ev.preventDefault();move(ev)});
+ function move(ev){if(!mode)return;var p=ang(ev),t0=CK.t;
+  if(mode===2){var m=Math.round(p.a/6)%60,pm=t0%60,hb=Math.floor(t0/60);if(pm>45&&m<15)hb++;else if(pm<15&&m>45)hb--;if(hb>11){hb=0;CK.pm^=1}else if(hb<0){hb=11;CK.pm^=1}CK.t=hb*60+m}
+  else{var t=(Math.round(p.a/2.5)*5)%720;if(t0>600&&t<120||t0<120&&t>600)CK.pm^=1;CK.t=t}
+  draw()}
+ sv.addEventListener('pointermove',move);
+ function up(){mode=0}sv.addEventListener('pointerup',up);sv.addEventListener('pointercancel',up);
+ pb.addEventListener('click',function(){CK.pm^=1;draw()});
+ w.querySelector('.ckn2').addEventListener('click',function(){var d=new Date();CK={t:(d.getHours()%12)*60+d.getMinutes(),pm:d.getHours()>=12?1:0};draw()});
+ draw();return w}
+function openSet(k){var S=(window.SETS||{})[k];if(!S)return;var o=$('#sp');if(!o){o=mkEl('div','sp2');o.id='sp';o.innerHTML='<div class="sb"><div class="sgd"></div></div>';document.body.appendChild(o);o.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('.ckw'))return;o.hidden=true});document.addEventListener('keydown',function(e){if(e.key==='Escape')o.hidden=true})}
+ var g=o.querySelector('.sgd');g.textContent='';var ow=o.querySelector('.ckw');if(ow)ow.remove();if(k==='clock')o.querySelector('.sb').insertBefore(clockW(),g);g.style.gridTemplateColumns='repeat('+S.c+',1fr)';
  S.l.forEach(function(l){var p=l.split('|').map(function(x){return x.trim()}),d=mkEl('div','sc'),h=mkEl('b','sh'),y=mkEl('span','sy'),m=mkEl('i','sm2');h.textContent=p[0];y.appendChild(tonify(p[1]));m.textContent=p[2]||'';d.appendChild(h);d.appendChild(y);d.appendChild(m);g.appendChild(d)});o.hidden=false}
 function tap(c){
  if(EM){editWord(c);return}

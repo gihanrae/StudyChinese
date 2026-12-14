@@ -296,3 +296,14 @@ body.mv .c{box-shadow:none!important}
 .sc{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:4px 2px;border:1px solid var(--ln);border-radius:5px;min-width:0;text-align:center}
 .sc .sh{font:400 15px/1.1 "LXGW WenKai TC","Kaiti SC",STKaiti,KaiTi,serif}
 .sc .sy{font-size:9px;color:var(--fg)}.sc .sm2{font-style:normal;font-size:9px;color:var(--mut)}
+
+.ckw{display:flex;flex-direction:column;align-items:center;gap:4px;margin:0 0 8px}
+.ckw svg{width:200px;max-width:70vw;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.ckw svg:active{cursor:grabbing}
+.ckf{fill:var(--bg);stroke:var(--ln);stroke-width:2}.ckt{stroke:var(--gh);stroke-width:1}
+.ckn{fill:var(--mut);font:400 11px "LXGW WenKai TC","Kaiti SC",STKaiti,KaiTi,serif;text-anchor:middle}
+.ckh{stroke:var(--fg);stroke-width:6;stroke-linecap:round}.ckm{stroke:hsl(212 62% 55%);stroke-width:4;stroke-linecap:round}.ckc{fill:var(--fg)}
+.ckr{text-align:center;display:flex;flex-direction:column;align-items:center;gap:1px;min-height:92px}
+.ckz{font:400 22px/1.2 "LXGW WenKai TC","Kaiti SC",STKaiti,KaiTi,serif}.cky{font-size:11px}.cke{font-size:10px;color:var(--mut)}
+.ckl{display:flex;gap:6px;align-items:baseline;font-size:10px;color:var(--mut)}.ckl b{font:400 14px "LXGW WenKai TC","Kaiti SC",STKaiti,KaiTi,serif;color:var(--fg)}
+.ckb{display:flex;gap:6px}
