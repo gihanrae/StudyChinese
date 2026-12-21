@@ -38,6 +38,9 @@ window.VOCAB=`
 朋友 | péngyou | friend | 他是我朋友。 | ~我朋友 · 外国朋友 · 男朋友/女朋友
 小姐 | xiǎojiě | Miss | 王小姐是老师。 | ~surname + 小姐: 王小姐
 人 | rén | person | 他是好人。 | ~country + 人 = nationality: 中国人 · 数 + 个 + 人
+姑娘 | gūniang | girl; young woman | 那个姑娘很漂亮。 | ~一个姑娘
+经理 | jīnglǐ | manager | 他是公司的经理。 | ~surname + 经理: 王经理
+留学生 | liúxuéshēng | international student (studying abroad) | 她是中国留学生。 | ~留学 = study abroad
 [people/Countries]
 中国 | Zhōngguó | China | 我去中国。 | ~去 + place (no 到) · 中国人
 英国 | Yīngguó | UK | 他是英国人。 | ~英国人 = British
@@ -73,6 +76,10 @@ window.VOCAB=`
 俄语 | Éyǔ | Russian | 他说俄语。 | ~说 + 俄语 · 俄罗斯 → 俄
 日语 | Rìyǔ | Japanese | 我学习日语。 | ~学习 + 日语 · 日本 + 语
 汉字 | Hànzì | Chinese characters | 我会写汉字。 | ~写 + 汉字 · 汉 = Han, 字 = character
+生词 | shēngcí | new word | 今天的生词很多。 | ~生 = unfamiliar
+口语 | kǒuyǔ | spoken language | 我练习口语。 | ~口 = mouth
+课文 | kèwén | lesson text | 请念课文。 | ~念 + 课文
+语法 | yǔfǎ | grammar | 汉语语法不难。 | ~法 = rule
 [things/School & culture]
 学院 | xuéyuàn | institute / college | 外语学院 | ~place name + 学院
 系 | xì | department | 我是中文系。 | ~subject + 系: 中文系
@@ -83,7 +90,7 @@ window.VOCAB=`
 课 | kè | class / lesson | 我下午有课。 | ~有课 · 上课 = attend class
 功夫 | gōngfu | kung fu | 我喜欢中国功夫。 | ~中国功夫 · also = skill/effort
 问题 | wèntí | question / problem | 我有一个问题。 | ~有 + 个 + 问题 · 回答问题 · 没问题 = no problem
-太极拳 | tàijíquán | tai chi (taiji boxing) | 爷爷每天打太极拳。 | new | ~打 + 太极拳 (打, not 做)
+太极拳 | tàijíquán | tai chi (taiji boxing) | 爷爷每天打太极拳。 | ~打 + 太极拳 (打, not 做)
 [things/Places]
 国 | guó | country | 中国 | ~X + 国 = country: 中国, 英国
 外国 | wàiguó | foreign country | 他是外国人。 | ~外国人 = foreigner
@@ -97,6 +104,17 @@ window.VOCAB=`
 书店 | shūdiàn | bookstore | 我们去书店买书。 | ~去 + 书店 · 书 + 店
 体育馆 | tǐyùguǎn | gymnasium / sports hall | 体育馆很大。 | ~bigger than a gym · 体育 = sports, 馆 = hall
 公园 | gōngyuán | park | 我们在公园。 | ~在 + 公园 · 去 + 公园
+公司 | gōngsī | company | 他在公司工作。 | ~一家公司
+邮局 | yóujú | post office | 我去邮局寄包裹。 | ~去 + 邮局
+幼儿园 | yòu'éryuán | kindergarten | 她的儿子上幼儿园。 | ~上 + school = attend
+小学 | xiǎoxué | primary school | 他上小学。 | ~幼儿园 → 小学 → 中学 → 大学
+中学 | zhōngxué | secondary school | 我姐姐是中学老师。 | ~初中 + 高中
+初中 | chūzhōng | junior secondary school | 她上初中。 | ~first 3 years of 中学
+高中 | gāozhōng | senior secondary school | 哥哥上高中。 | ~last 3 years of 中学
+大学 | dàxué | university | 我在大学学习汉语。 | ~上大学
+南方 | nánfāng | the south | 他是南方人。 | ~北方 = the north
+欧洲 | Ōuzhōu | Europe | 我想去欧洲旅行。 | ~洲 = continent
+上海 | Shànghǎi | Shanghai | 上海很大。 | ~去 + 上海
 [things/Numbers]
 零 | líng | zero | 零四号 | ~0 in the middle: 一百零一
 一 | yī | one | 我有一个哥哥。 | ~yī · tone → yí before 4th, yì before 1-3
@@ -120,26 +138,32 @@ window.VOCAB=`
 [things/Everyday]
 名片 | míngpiàn | business card | 这是我的名片。 | ~一张名片
 名字 | míngzi | name | 你的名字是什么？ | ~你的名字是 + name
-衣服 | yīfu | clothes | 多穿点儿衣服。 | new | ~穿 + 衣服 · 一件衣服 (件 = measure)
-生活 | shēnghuó | life / to live | 我喜欢我的生活。 | new | ~noun & verb · daily life
+衣服 | yīfu | clothes | 多穿点儿衣服。 | ~穿 + 衣服 · 一件衣服 (件 = measure)
+生活 | shēnghuó | life / to live | 我喜欢我的生活。 | ~noun & verb · daily life
+电影 | diànyǐng | film; movie | 我们去看电影。 | ~看 + 电影 · 一个电影 / 一部电影
+电视 | diànshì | television | 我晚上看电视。 | ~看 + 电视
+日记 | rìjì | diary | 我每天写日记。 | ~写 + 日记
+包裹 | bāoguǒ | parcel | 我接到一个包裹。 | ~一个包裹
+事儿 | shìr | matter; thing; affair | 你有什么事儿？ | ~一件事儿
+惊喜 | jīngxǐ | pleasant surprise | 这是一个惊喜！ | ~给 + person + 一个惊喜
 [things/Body]
-身体 | shēntǐ | body / health | 爷爷身体很好。 | new | ~身体很好 = in good health
-身 | shēn | body | 我身上很冷。 | new | ~usually in words: 身体 · 全身 · 身上 = on the body
-全身 | quánshēn | whole body / all over | 我全身都疼。 | new | ~全身 + 都 + adj
-头 | tóu | head | 我头疼。 | new | ~头 + 疼 = headache
-嗓子 | sǎngzi | throat | 我嗓子疼。 | new | ~body part + 疼 · 嗓子发炎 = sore, inflamed throat
-牙齿 | yáchǐ | tooth / teeth | 我牙齿疼。 | new | ~spoken: 牙 · 牙疼 = toothache
-肚子 | dùzi | stomach / belly | 我肚子疼。 | new | ~肚子疼 = stomach ache
-血 | xuè / xiě | blood | 化验一下血。 | new | ~xuè = formal & in compounds · xiě = everyday speech
-大便 | dàbiàn | stool / to defecate | 化验大便。 | new | ~medical word · noun & verb
-小便 | xiǎobiàn | urine / to urinate | 化验小便。 | new | ~medical word · noun & verb
+身体 | shēntǐ | body / health | 爷爷身体很好。 | ~身体很好 = in good health
+身 | shēn | body | 我身上很冷。 | ~usually in words: 身体 · 全身 · 身上 = on the body
+全身 | quánshēn | whole body / all over | 我全身都疼。 | ~全身 + 都 + adj
+头 | tóu | head | 我头疼。 | ~头 + 疼 = headache
+嗓子 | sǎngzi | throat | 我嗓子疼。 | ~body part + 疼 · 嗓子发炎 = sore, inflamed throat
+牙齿 | yáchǐ | tooth / teeth | 我牙齿疼。 | ~spoken: 牙 · 牙疼 = toothache
+肚子 | dùzi | stomach / belly | 我肚子疼。 | ~肚子疼 = stomach ache
+血 | xuè / xiě | blood | 化验一下血。 | ~xuè = formal & in compounds · xiě = everyday speech
+大便 | dàbiàn | stool / to defecate | 化验大便。 | ~medical word · noun & verb
+小便 | xiǎobiàn | urine / to urinate | 化验小便。 | ~medical word · noun & verb
 [things/Hospital & medicine]
-医院 | yīyuàn | hospital | 我去医院看病。 | new | ~去 + 医院 (no 到)
-病 | bìng | illness / to get sick | 他病了。 | new | ~病了 = got sick · 生病 = fall ill
-药 | yào | medicine | 你要吃药。 | new | ~吃药 = take medicine · 喝中药 for herbal drinks
-中药 | zhōngyào | Chinese (herbal) medicine | 我不想吃中药。 | new | ~中 = Chinese · 中医 = Chinese medicine as a practice / its doctor
-西药 | xīyào | Western medicine | 我愿意吃西药。 | new | ~西 = Western, as in 西餐
-请假条 | qǐngjiàtiáo | leave note (asking for time off) | 这是我的请假条。 | new | ~写 + 请假条 · 请假 = ask for leave · 假 is jià here
+医院 | yīyuàn | hospital | 我去医院看病。 | ~去 + 医院 (no 到)
+病 | bìng | illness / to get sick | 他病了。 | ~病了 = got sick · 生病 = fall ill
+药 | yào | medicine | 你要吃药。 | ~吃药 = take medicine · 喝中药 for herbal drinks
+中药 | zhōngyào | Chinese (herbal) medicine | 我不想吃中药。 | ~中 = Chinese · 中医 = Chinese medicine as a practice / its doctor
+西药 | xīyào | Western medicine | 我愿意吃西药。 | ~西 = Western, as in 西餐
+请假条 | qǐngjiàtiáo | leave note (asking for time off) | 这是我的请假条。 | ~写 + 请假条 · 请假 = ask for leave · 假 is jià here
 [things/Objects]
 车 | chē | vehicle / car | 他的车很大。 | ~一辆车 (辆 = measure)
 电脑 | diànnǎo | computer | 我的电脑很好。 | ~一台电脑 (台 = measure)
@@ -157,6 +181,15 @@ window.VOCAB=`
 礼物 | lǐwù | gift | 这是我的礼物。 | ~送 + 礼物 · 一个礼物
 表 | biǎo | watch / clock | 我有一块表。 | ~一块表 (块 = measure for watches) · 手表 = wristwatch
 便条 | biàntiáo | short note | 我写了一张便条。 | ~写 + 便条 · 一张便条
+[things/Home]
+房子 | fángzi | house; flat | 我在找房子。 | ~一套房子
+厨房 | chúfáng | kitchen | 厨房很大。 | ~房 = room
+厕所 | cèsuǒ | toilet | 厕所在哪儿？ | ~politer: 洗手间
+卧室 | wòshì | bedroom | 卧室很小。 | ~一间卧室
+客厅 | kètīng | living room | 我们在客厅看电视。 | ~一个客厅
+楼 | lóu | building; floor | 我住三楼。 | ~数 + 楼 = floor · 一座楼 = a building
+房租 | fángzū | rent (money) | 房租很贵。 | ~房 house + 租 rent
+水电费 | shuǐdiànfèi | water and electricity charges | 房租不包括水电费。 | ~费 = fee
 
 [time/Days & weather]
 昨天 | zuótiān | yesterday | 昨天我喝咖啡了。 | ~time word before verb: 昨天我…
@@ -166,6 +199,12 @@ window.VOCAB=`
 年 | nián | year | 我学习了一年汉语。 | ~数 + 年 (no 个): 一年, 两年
 前 | qián | ago / in front | 两年前我去了中国。 | ~time + 前 = ago: 两年前
 天气 | tiānqì | weather | 今天天气很好。 | ~天气 + 很好
+晴天 | qíngtiān | sunny day; clear weather | 今天是晴天。 | ~opp. 阴天
+中午 | zhōngwǔ | noon | 我们中午吃饭。 | ~上午 → 中午 → 下午
+刚才 | gāngcái | just now | 刚才谁找我？ | ~before verb
+过去 | guòqù | the past; to go over | 过去我住在南方。 | ~过去 = in the past · 过去看看 = go over and look
+去年 | qùnián | last year | 我去年去了上海。 | ~去年 · 今年 · 明年
+第一次 | dì-yī cì | the first time | 这是我第一次来中国。 | ~第 + number = ordinal
 [time/Dates & time]
 今年 | jīnnián | this year | 今年我二十岁。 | ~time word before verb · 去年 last / 明年 next
 月 | yuè | month | 十二月我去北京。 | ~数 + 月 (no 个) · 一个月 = one month long
@@ -201,6 +240,13 @@ window.VOCAB=`
 鸡 | jī | rooster | 我属鸡。
 狗 | gǒu | dog | 我属狗。
 猪 | zhū | pig | 我属猪。
+[time/Festivals]
+节 | jié | festival; holiday | 春节是中国最大的节。 | ~also 节日 jiérì
+节日 | jiérì | festival; holiday | 节日快乐！ | ~节日 + 快乐
+圣诞节 | Shèngdàn Jié | Christmas | 圣诞节快乐！ | ~圣诞 = Christmas
+元旦 | Yuándàn | New Year's Day | 元旦是一月一号。 | ~1 January
+春节 | Chūnjié | Spring Festival (Chinese New Year) | 春节我回家。 | ~lunar new year
+复活节 | Fùhuó Jié | Easter | 复活节你去哪儿？ | ~复活 = come back to life
 
 [food/Drinks]
 茶 | chá | tea | 我喝茶。 | ~喝 + 茶 · 一杯茶
@@ -213,7 +259,7 @@ window.VOCAB=`
 可口可乐 | Kěkǒu Kělè | Coca-Cola | 我要一瓶可口可乐。 | ~一瓶 + brand
 百事可乐 | Bǎishì Kělè | Pepsi | 我喜欢百事可乐。 | ~喜欢 + brand
 咖啡 | kāfēi | coffee | 我喝咖啡。 | ~喝咖啡 · 一杯咖啡
-水 | shuǐ | water | 你要多喝水。 | new | ~喝 + 水 · 一杯水
+水 | shuǐ | water | 你要多喝水。 | ~喝 + 水 · 一杯水
 [food/Dishes]
 蛋糕 | dàngāo | cake | 我吃蛋糕。 | ~吃 + food
 烤鸭 | kǎoyā | roast duck | 北京烤鸭很好吃。 | ~吃 + 烤鸭
@@ -247,14 +293,17 @@ window.VOCAB=`
 有 | yǒu | have / exist | 我有咖啡。 | ~有 + noun · neg 没有 (never 不有)
 没有 | méiyǒu | not have | 我没有哥哥。 | ~没有 + noun
 要 | yào | want | 我要咖啡。 | ~要 + noun / verb
-想 | xiǎng | to want / to think / to miss | 我想休息。 | new | ~想 + verb = would like to (softer than 要) · 想 + person = miss
-愿意 | yuànyì | to be willing | 你愿意住院吗？ | new | ~愿意 + verb · neg 不愿意
+想 | xiǎng | to want / to think / to miss | 我想休息。 | ~想 + verb = would like to (softer than 要) · 想 + person = miss
+愿意 | yuànyì | to be willing | 你愿意住院吗？ | ~愿意 + verb · neg 不愿意
 [verbs/Study & know]
 学习 | xuéxí | study | 我学习汉语。 | ~学习 + noun
 教 | jiāo | teach | 王老师教学生汉语。 | ~S + 教 + O1 + O2 · double object
 选修 | xuǎnxiū | to take as an elective | 我选修了历史。 | ~选修 + subject · 了 for done
 开学 | kāixué | school opens | 他明天开学。 | ~time + 开学
 知道 | zhīdào | know (a fact) | 我知道。 | ~知道 + clause · neg 不知道
+念 | niàn | to read aloud | 请念生词。 | ~念 + text · 看书 = read silently
+复习 | fùxí | to review; to revise | 我复习课文。 | ~opp. 预习 preview
+练习 | liànxí | to practise; an exercise | 我们练习口语。 | ~verb & noun
 [verbs/Meet & talk]
 问 | wèn | to ask | 他问王小云什么光盘好。 | ~问 + person + question
 认识 | rènshi | know (a person) | 认识你很高兴。 | ~认识 + person
@@ -262,9 +311,16 @@ window.VOCAB=`
 叫 | jiào | to be called | 我叫大为。 | ~我叫 + name
 说 | shuō | speak / say | 他说汉语。 | ~说 + language
 请问 | qǐngwèn | may I ask | 请问，你叫什么？ | ~请问, + question
-请 | qǐng | please / invite | 请坐。 | ~请 + verb: 请坐
+请 | qǐng | please / invite | 请坐。 | ~请 + verb: 请坐 · S + 请 + O1 + V2 + O2: 我请朋友吃饭
 进来 | jìnlái | come in | 请进来。 | ~请 + 进来
 坐 | zuò | sit | 请坐。 | ~请坐
+听 | tīng | to listen; to hear | 我喜欢听音乐。 | ~听 + 音乐
+听说 | tīngshuō | to hear (that); I've heard | 听说你找到房子了。 | ~听说 + clause
+告诉 | gàosu | to tell | 请告诉我你的名字。 | ~告诉 + person + thing
+打电话 | dǎ diànhuà | to make a phone call | 我给妈妈打电话。 | ~给 + person + 打电话
+让 | ràng | to let; to make (someone do) | 妈妈让我洗衣服。 | ~S + 让 + O1 + V2 + O2: 老师让我们念课文
+问好 | wènhǎo | to send regards; to greet | 请向你爸爸妈妈问好。 | ~向 + person + 问好
+回信 | huíxìn | to reply to a letter; a reply | 请给我回信。 | ~给 + person + 回信
 [verbs/Do & go]
 喝 | hē | drink | 你喝什么？ | ~喝 + drink
 去 | qù | go | 我们去中国。 | ~去 + place (no 到) · neg 不去
@@ -277,6 +333,11 @@ window.VOCAB=`
 等 | děng | wait | 请等一下。 | ~等 + 一下 · 等 + person: 等你
 写 | xiě | write | 我会写汉字。 | ~写 + 汉字 / 便条
 回答 | huídá | answer / reply | 请回答问题。 | ~回答 + 问题
+办 | bàn | to do; to handle | 这件事儿怎么办？ | ~怎么办 = what to do
+帮助 | bāngzhù | to help; help | 谢谢你帮助我。 | ~帮助 + person
+包括 | bāokuò | to include | 房租包括水电费吗？ | ~neg 不包括
+得 | dé | to get; to receive | 他得了感冒。 | ~three readings: dé get · děi must · de links verb + result
+喂 | wèi | hello (on phone); hey; to feed | 喂，你好！ | ~phone greeting often said wéi · 喂狗 wèi = feed the dog
 [verbs/Daily life]
 上课 | shàngkè | go to class | 我八点上课。 | ~verb + object · time before verb
 下课 | xiàkè | class is over | 我十点下课。 | ~opp. 上课
@@ -289,20 +350,30 @@ window.VOCAB=`
 吸烟 | xīyān | smoke | 这儿不能吸烟。 | ~不能 + 吸烟
 拍照 | pāizhào | take a photo | 我可以拍照吗？ | ~verb + object · 照片 = photo
 打的 | dǎdī | hail a taxi | 我们打的去。 | ~colloquial · 的 read dī · 打车 also
-穿 | chuān | to wear / put on | 今天很冷，你要多穿衣服。 | new | ~穿 + clothes, shoes · 戴 for hats, glasses, watches
+穿 | chuān | to wear / put on | 今天很冷，你要多穿衣服。 | ~穿 + clothes, shoes · 戴 for hats, glasses, watches
+散步 | sànbù | to take a walk | 我们去公园散步。 | ~verb + object: 散散步
+租 | zū | to rent | 我想租一套房子。 | ~租 + place · 房租 = rent
+打扫 | dǎsǎo | to clean; to sweep | 我打扫房间。 | ~打扫 + place
+洗 | xǐ | to wash | 我洗衣服。 | ~洗 + thing
+整理 | zhěnglǐ | to tidy; to put in order | 请整理你的卧室。 | ~整理 + thing
+住 | zhù | to live; to stay | 你住哪儿？ | ~住 + place · 住在 + place
+寄 | jì | to post; to mail | 我给朋友寄礼物。 | ~给 + person + 寄 + thing
+接到 | jiēdào | to receive (a call, letter) | 我接到他的电话。 | ~接 + 到 = result
+打工 | dǎgōng | to work part-time | 他在餐厅打工。 | ~在 + place + 打工
+旅行 | lǚxíng | to travel | 我们去欧洲旅行。 | ~去 + place + 旅行
 [verbs/Health]
-看病 | kànbìng | to see a doctor | 我要去医院看病。 | new | ~verb + object · also: a doctor seeing patients
-挂号 | guàhào | to register (at a hospital) | 看病要先挂号。 | new | ~the first step at a Chinese hospital
-发烧 | fāshāo | to have a fever | 我发烧了。 | new | ~发烧了 = now has a fever · 发高烧 = high fever
-烧 | shāo | to burn / to heat | 我给你烧水。 | new | ~烧水 = boil water · 发烧 = have a fever
-发炎 | fāyán | to become inflamed | 你的嗓子发炎了。 | new | ~body part + 发炎了
-感冒 | gǎnmào | to catch a cold / a cold | 我感冒了。 | new | ~verb & noun · 感冒了 = caught a cold
-化验 | huàyàn | to have a lab test | 你去化验一下血。 | new | ~化验 + 血 / 大便 / 小便
-打针 | dǎzhēn | to have an injection | 我不想打针。 | new | ~verb + object · also: to give a shot
-住院 | zhùyuàn | to be hospitalized | 他要住院吗？ | new | ~住 = stay · 出院 = leave hospital
-开刀 | kāidāo | to have an operation | 他要开刀吗？ | new | ~spoken · formal: 手术 shǒushù
-休息 | xiūxi | to rest / take a break | 你要多休息。 | new | ~休息一下 · 多休息 = rest more
-锻炼 | duànliàn | to exercise | 我们常常锻炼身体。 | new | ~锻炼 + 身体 = work out
+看病 | kànbìng | to see a doctor | 我要去医院看病。 | ~verb + object · also: a doctor seeing patients
+挂号 | guàhào | to register (at a hospital) | 看病要先挂号。 | ~the first step at a Chinese hospital
+发烧 | fāshāo | to have a fever | 我发烧了。 | ~发烧了 = now has a fever · 发高烧 = high fever
+烧 | shāo | to burn / to heat | 我给你烧水。 | ~烧水 = boil water · 发烧 = have a fever
+发炎 | fāyán | to become inflamed | 你的嗓子发炎了。 | ~body part + 发炎了
+感冒 | gǎnmào | to catch a cold / a cold | 我感冒了。 | ~verb & noun · 感冒了 = caught a cold
+化验 | huàyàn | to have a lab test | 你去化验一下血。 | ~化验 + 血 / 大便 / 小便
+打针 | dǎzhēn | to have an injection | 我不想打针。 | ~verb + object · also: to give a shot
+住院 | zhùyuàn | to be hospitalized | 他要住院吗？ | ~住 = stay · 出院 = leave hospital
+开刀 | kāidāo | to have an operation | 他要开刀吗？ | ~spoken · formal: 手术 shǒushù
+休息 | xiūxi | to rest / take a break | 你要多休息。 | ~休息一下 · 多休息 = rest more
+锻炼 | duànliàn | to exercise | 我们常常锻炼身体。 | ~锻炼 + 身体 = work out
 [verbs/Like, make & work]
 喜欢 | xǐhuan | to like | 我喜欢咖啡。 | ~喜欢 + noun / verb
 爱 | ài | to love | 我爱我妈妈。 | ~爱 + person
@@ -314,7 +385,7 @@ window.VOCAB=`
 卖 | mài | to sell | 书店卖报纸。 | ~买 buy (mǎi 3rd) vs 卖 sell (mài 4th)
 送 | sòng | to give (as a gift) | 我送您一个苹果。 | ~S + 送 + O1 + O2 · double object
 给 | gěi | to give | 您给我三斤葡萄。 | ~S + 给 + O1 + O2 · double object
-找 | zhǎo | to give change / look for | 我找您五块钱。 | ~S + 找 + O1 + O2 · 找(钱) = give change
+找 | zhǎo | to look for / to give change | 我找您五块钱。 | ~S + 找 + O1 + O2 · 找(钱) = give change
 [verbs/Party & birth]
 过 | guò | to celebrate / spend (time) | 我们过生日。 | ~过 + 生日 · verb + 过 = ever done
 参加 | cānjiā | to take part in | 我参加聚会。 | ~参加 + event
@@ -335,9 +406,20 @@ window.VOCAB=`
 有名 | yǒumíng | famous | 他很有名。 | ~很 + 有名 · 有 + 名 (name)
 难 | nán | difficult | 汉字很难。 | ~很 + 难 · neg 不难 · opp. 容易
 快 | kuài | fast / quick | 他的车很快。 | ~很 + 快 · 快…了 = soon · not 块 (yuan)
-舒服 | shūfu | comfortable | 我不舒服。 | new | ~很舒服 · 不舒服 = feel unwell
-疼 | téng | painful / sore | 我头很疼。 | new | ~body part + 疼
-冷 | lěng | cold | 今天很冷。 | new | ~temperature · a cold (illness) = 感冒
+舒服 | shūfu | comfortable | 我不舒服。 | ~很舒服 · 不舒服 = feel unwell
+疼 | téng | painful / sore | 我头很疼。 | ~body part + 疼
+冷 | lěng | cold | 今天很冷。 | ~temperature · a cold (illness) = 感冒
+脏 | zāng | dirty | 房间很脏。 | ~很 + 脏 · also zàng = organ
+乱 | luàn | messy; disordered | 我的卧室很乱。 | ~很 + 乱
+对 | duì | right; correct | 你说得对。 | ~对 / 不对
+亲爱 | qīn'ài | dear | 亲爱的妈妈： | ~亲爱的 + name, to open a letter
+方便 | fāngbiàn | convenient | 这儿很方便。 | ~很 + 方便
+巧 | qiǎo | coincidental; what luck | 真巧！ | ~真巧 = what a coincidence
+热心 | rèxīn | warm-hearted; eager to help | 王经理很热心。 | ~很 + 热心
+合适 | héshì | suitable | 这套房子很合适。 | ~对 + person + 合适
+新 | xīn | new | 这是我的新房子。 | ~新 + noun · opp. 旧
+年轻 | niánqīng | young | 经理很年轻。 | ~很 + 年轻
+不好意思 | bù hǎoyìsi | sorry; excuse me; embarrassed | 不好意思，我来晚了。 | ~lighter than 对不起
 [adj/Traits]
 男 | nán | male | 他是我男朋友。 | ~男朋友 · 男人
 女 | nǚ | female | 她是我女朋友。 | ~女朋友 · 女人
@@ -382,7 +464,7 @@ window.VOCAB=`
 几月 | jǐ yuè | which month | 你几月出生？ | ~几 + 月
 几号 | jǐ hào | which date | 今天几号？ | ~几 + 号 · answer: 三号
 星期几 | xīngqī jǐ | what day of the week | 今天星期几？ | ~星期 + 几 (几 last)
-怎么 | zěnme | how / why | 你怎么去？ / 你怎么这么忙？ / 你怎么没去上课？ | new | ~S + 怎么 + V + O = how · 怎么 + adj/adv = why (surprise) · 怎么 + 不/没 + V = how come … not?
+怎么 | zěnme | how / why | 你怎么去？ / 你怎么这么忙？ / 你怎么没去上课？ | ~S + 怎么 + V + O = how · 怎么 + adj/adv = why (surprise) · 怎么 + 不/没 + V = how come … not?
 为什么 | wèishénme | why | 你为什么学汉语？ | ~为什么 + verb · answer 因为…
 哪里 | nǎli | where / "not at all" | 哪里，哪里。 | ~你在哪里？ = where · reply to a compliment = modest "not at all"
 
@@ -395,9 +477,11 @@ window.VOCAB=`
 们 | men | plural suffix | 我们是学生。 | ~人 + 们 · not after numbers
 和 | hé | and | 我和妹妹都是学生。 | ~A 和 B · nouns only
 跟…一起… | gēn…yìqǐ | together with… | 我跟朋友一起去商场。 | ~S + 跟 + person + 一起 + V
-吧 | ba | particle: suggestion / soft command / guess | 你休息吧。 | new | ~suggest: 我们去吧 · guess: 你感冒了吧？
-还是 | háishi | or (in questions) | 你喝茶还是喝咖啡？ | new | ~A 还是 B？ · statements use 或者 · 还是…吧 = had better
-一起 | yìqǐ | together | 我们一起去医院吧。 | new | ~S + 一起 + V · 跟 + person + 一起
+吧 | ba | particle: suggestion / soft command / guess | 你休息吧。 | ~suggest: 我们去吧 · guess: 你感冒了吧？
+还是 | háishi | or (in questions) | 你喝茶还是喝咖啡？ | ~A 还是 B？ · statements use 或者 · 还是…吧 = had better
+一起 | yìqǐ | together | 我们一起去医院吧。 | ~S + 一起 + V · 跟 + person + 一起
+可是 | kěshì | but | 房子很好，可是房租很贵。 | ~clause，可是 + clause
+可能 | kěnéng | maybe; possible | 他可能不知道。 | ~可能 = possibility · 会 = will (prediction) or learned skill · together: 他可能会来
 [other/Degree & scope]
 很 | hěn | very | 我很忙。 | ~很 + adj · neutral "very"
 也 | yě | also | 我也很忙。 | ~subject + 也 + verb/adj
@@ -414,9 +498,9 @@ window.VOCAB=`
 再 | zài | again (future) | 请再说一遍。 | ~再 + verb: future repeat
 又…了 | yòu…le | again (already happened) | 他又来了。 | ~又 + verb + 了: repeat in past
 一点儿 | yìdiǎnr | a little (bit) | 我会说一点儿汉语。 | ~一点儿 + noun/adj · neg: 一点儿也不 / 一点儿都没有 = not at all: 我一点儿也不累
-全 | quán | whole / all | 我们全家都很好。 | new | ~全 + noun: 全家 · 全身
-每 | měi | every / each | 爷爷每天锻炼。 | new | ~每 + (measure) + noun · often with 都: 每个人都
-有点儿 | yǒudiǎnr | a bit / somewhat (usually unwanted) | 我有点儿不舒服。 | new | ~有点儿 + adj / verb · mostly for bad things, not only feelings: 有点儿贵 · compare: 便宜一点儿
+全 | quán | whole / all | 我们全家都很好。 | ~全 + noun: 全家 · 全身
+每 | měi | every / each | 爷爷每天锻炼。 | ~每 + (measure) + noun · often with 都: 每个人都
+有点儿 | yǒudiǎnr | a bit / somewhat (usually unwanted) | 我有点儿不舒服。 | ~有点儿 + adj / verb · mostly for bad things, not only feelings: 有点儿贵 · compare: 便宜一点儿
 [other/Measure words]
 个 | gè | general measure word | 我有三个朋友。 | ~数 + 个 + noun (default measure)
 张 | zhāng | measure word (flat things) | 我有两张照片。 | ~数 + 张 + flat things: 两张照片
@@ -436,6 +520,9 @@ window.VOCAB=`
 角 | jiǎo | jiao (written, 0.1) | 五角 | ~written · 1/10 元 · spoken 毛
 毛 | máo | mao (spoken, 0.1) | 二十五块五毛 | ~spoken · 1/10 块
 分 | fēn | fen (0.01 yuan) / minute | 三十八块五毛五分 | ~money: 1/100 元 · time: 点 + 分, 0 said líng: 三点零五分
+件 | jiàn | measure word (clothes, matters, gifts) | 一件衣服 | ~数 + 件 + 衣服 / 事儿 / 礼物
+套 | tào | measure word (flats, houses, sets) | 一套房子 | ~数 + 套 + noun
+间 | jiān | measure word (rooms) | 两间卧室 | ~数 + 间 + room
 [other/Polite phrases]
 对不起 | duìbuqǐ | sorry | 对不起，我不知道。 | ~reply: 没关系
 没关系 | méi guānxi | it's okay | 没关系。 | ~reply to 对不起
@@ -451,7 +538,7 @@ window.VOCAB=`
 可以吗 | kěyǐ ma | is it okay? | 我坐这儿，可以吗？ | ~statement, 可以吗？
 行 | xíng | okay | 行，没问题。 | ~行 / 不行
 现在 | xiànzài | now | 现在我很忙。 | ~time word before verb
-会 | huì | can (know how to) / will | 我会说汉语。 | ~会 + verb = learned skill · neg 不会
+会 | huì | can (know how to) / will | 我会说汉语。 | ~会 + verb = learned skill · neg 不会 · also "will": 明天会很冷 · compare 可能
 能 | néng | can / be able to | 我今天能去。 | ~能 + verb = ability / circumstance · neg 不能
 应该 | yīnggāi | should | 你应该睡觉。 | ~应该 + verb · neg 不应该
 
