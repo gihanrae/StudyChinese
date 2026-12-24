@@ -24,7 +24,7 @@ window.VOCAB=`
 医生 | yīshēng | doctor | 他是医生。 | ~A 是 + job (no 个)
 记者 | jìzhě | journalist | 她是记者。 | ~A 是 + job
 学生 | xuésheng | student | 我是学生。 | ~A 是 + 学生 · 学生 = student(s)
-教授 | jiàoshòu | professor | 陈教授教了我汉语。 | ~surname + 教授: 陈教授
+教授 | jiàoshòu | professor | 陈教授教过我汉语。 | ~surname + 教授: 陈教授
 助教 | zhùjiào | teaching assistant | 他是我们的助教。 | ~A 是 + job
 系主任 | xìzhǔrèn | department head | 王老师是系主任。 | ~surname + 系主任
 律师 | lǜshī | lawyer | 他是律师。 | ~A 是 + job
@@ -82,7 +82,7 @@ window.VOCAB=`
 语法 | yǔfǎ | grammar | 汉语语法不难。 | ~法 = rule
 [things/School & culture]
 学院 | xuéyuàn | institute / college | 外语学院 | ~place name + 学院
-系 | xì | department | 我是中文系。 | ~subject + 系: 中文系
+系 | xì | department | 我是中文系的学生。 | ~subject + 系: 中文系
 专业 | zhuānyè | major / speciality | 你的专业是什么？ | ~我的专业是 + subject
 教育 | jiàoyù | education | 我们学院的教育很好。 | ~noun · 教育 + 学院
 文化 | wénhuà | culture | 我也要学中国文化。 | ~中国文化 · subject noun
@@ -129,7 +129,7 @@ window.VOCAB=`
 九 | jiǔ | nine | 九号我很忙。 | ~九号
 号 | hào | number / day | 我的宿舍是四号。 | ~数 + 号 = date / room · spoken (written 日)
 [things/Tens & hundreds]
-十 | shí | ten (10) | 十号是明天。 / 一百一十 = 110 / 一百一十一 = 111 | ~11-19 = 十 + digit · 20+ = digit + 十
+十 | shí | ten (10) | 明天是十号。 / 一百一十 = 110 / 一百一十一 = 111 | ~11-19 = 十 + digit · 20+ = digit + 十
 百 | bǎi | hundred (100) | 这儿有一百个人。 / 一百零一 = 101 / 我的宿舍是一百零一号。 | ~一百零一 = 101 · 零 fills skipped place
 [things/Arithmetic]
 加 | jiā | plus (+) | 五十六加十二是多少？五十六加十二是六十八。 | ~A 加 B 是 C

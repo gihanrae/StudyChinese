@@ -11,7 +11,6 @@ Hover a character to see its stroke order. Check pinyin and meaning. Build sente
 | Pinyin + meaning + example | Click / tap (or hold) |
 | Map | Scroll = zoom (up to 40×), middle-drag (or drag empty space) = pan, pinch / one finger on phone, **Fit** button = fit all |
 | Layout | Each group is its own compact block of cards (cards are 44px, 2px gap; blocks sit 6px apart, 3×). Blocks are packed tightly (shapes chosen to fill gaps), so the order is roughly, not exactly, the vocab-file order. Search re-packs the blocks around the matches, **Fit** or the 汉语 dot shows everything. **Groups** in the top bar shows tiny dim group names on each group's first row (remembered); full labels with edit buttons appear in **Edit** mode |
-| Attention | Every pinyin / meaning check is counted. Most-checked words get a slightly deeper colour. **Reset counts** clears them |
 | Build a sentence | Drag cards into the bottom box, or type hanzi / pinyin / English and press Enter |
 | Write | **Write**, then tap a card and trace it |
 | Search | Hanzi, pinyin (no tones) or English. Type `new` to see only new words |
@@ -21,15 +20,9 @@ Hover a character to see its stroke order. Check pinyin and meaning. Build sente
 
 Pinyin and meaning hide again after 4 seconds.
 
-## Story
+## Practice test
 
-**Story** in the top bar opens one continuous story in nine chapters that uses every word in the list (check with a quick search when you add words, then add a line for them). Each line is big; tap it to show pinyin and meaning, tap again to hide.
-To edit or add lines, change the block at the top of `story.html`:
-
-```
-[Scene title]
-speaker | 汉字 | pinyin | english
-```
+**Practice** tells one continuous story, one sentence at a time, in order. Read it, hold **Hold to reveal** for pinyin and meaning, then **Next** or **Back**. **Listen** reads the sentence aloud using your device’s Chinese voice. Your place is remembered. The sentences cover every word in the list; after adding words, add a line for them in `data/practice.js`.
 
 ## Colors
 
@@ -43,4 +36,4 @@ Edits live in this browser; **Export** saves everything as `vocab.txt` to paste 
 
 ## Files
 
-`index.html` shell · `css/app.css` · `js/app.js` · `data/vocab.js` words · `data/strokes.js` stroke data for every word (offline) · `vendor/` stroke library. After adding words to `data/vocab.js`, run `python bake-strokes.py` once (needs internet) to embed their strokes.
+`index.html` shell · `css/app.css` · `js/app.js` · `data/vocab.js` words · `data/practice.js` test sentences · `data/strokes.js` stroke data for every word (offline) · `vendor/` stroke library. After adding words to `data/vocab.js`, run `python bake-strokes.py` once (needs internet) to embed their strokes.

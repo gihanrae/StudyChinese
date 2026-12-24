@@ -97,8 +97,7 @@ function hz(c,on){
  else{delete c.dataset.h;setTimeout(function(){if(c._tk===tk)ws.forEach(function(w){w.hideCharacter({duration:0})})},220)}}
 
 /* ---- data ---- */
-var items=[],seq=0,added=[],byKey={},N={};
-try{N=JSON.parse(sget('mv_n')||'{}')}catch(e){N={}}
+var items=[],seq=0,added=[],byKey={};
 function parseLine(line,cat){
  var p=line.split(/\t|\|/).map(function(x){return x.trim()});
  if(p.length<3||!p[0]||p[0]==='汉字')return null;
@@ -107,8 +106,8 @@ function idx(it){it.s=norm(it.h+' '+it.p+' '+it.e);it.pn=norm(it.p).replace(/[^a
 function addItem(o,user){
  var ci=catIdx(o.c);if(ci<0)return null;
  var k=o.k||o.h.replace(/\s/g,'')+'|'+o.c;
- var it={h:o.h,p:o.p,e:o.e,x:o.x||'',g:o.g||'',set:o.set||'',c:ci,ck:o.c,sb:o.sb||'',k:k,id:seq++,n:N[k]||0,u:!!user,nw:!!o.nw};
- idx(it);it.el=card(it);items.push(it);byKey[k]=it;heat(it);return it}
+ var it={h:o.h,p:o.p,e:o.e,x:o.x||'',g:o.g||'',set:o.set||'',c:ci,ck:o.c,sb:o.sb||'',k:k,id:seq++,u:!!user,nw:!!o.nw};
+ idx(it);it.el=card(it);items.push(it);byKey[k]=it;return it}
 function card(it){
  var d=document.createElement('div'),n=Array.from(it.h.replace(/\s/g,'')).length||1;
  d.className='c'+(it.nw?' nw':'')+(it.set?' st':'');d.tabIndex=0;d.setAttribute('role','button');d._it=it;tint(d,it.c);
@@ -116,7 +115,6 @@ function card(it){
  var b=document.createElement('b');b.className='gl';b.style.fontWeight='400';b.appendChild(glyphs(it.h,true));d.appendChild(b);
  var nd=document.createElement('span');nd.className='nd';nd.title='New';d.appendChild(nd);lazyPaint(d);
   return d}
-function heat(it){var h=it.n>0?Math.min(1,Math.log2(it.n+1)/3.5):0;it.hv=h;it.el.style.setProperty('--heat',h.toFixed(2));it.el.classList.toggle('hot',h>=.5)}
 
 var cat=-1,csub='';
 (window.VOCAB||'').split('\n').forEach(function(l){
@@ -303,14 +301,12 @@ qi.addEventListener('input',filt);
 
 /* ---- tap or hold = full card (pinyin + meaning), auto-hide ---- */
 var AUTO=4000,sup=false,sortT=null;
-function saveN(){var o={};items.forEach(function(i){if(i.n>0)o[i.k]=i.n});N=o;sset('mv_n',JSON.stringify(o))}
 function revealed(){return grid.querySelector('.c[data-s="1"],.c[data-s="2"]')}
 function trySort(){}
 function hide(c){c.dataset.s=0;clearTimeout(c._ah);if(tipFor===c)hideTip();if(!canHover)hz(c,false)}
 function setS(c,s){c.dataset.s=s;showTip(c,s);c.classList.remove('pop');void c.offsetWidth;c.classList.add('pop');clearTimeout(c._ah)}
 function setNew(it,v){it.nw=!!v;it.el.classList.toggle('nw',it.nw);
  if(it.u){added.forEach(function(r){if(kOf(r)===it.k)r.nw=it.nw});sset('mv_add',JSON.stringify(added))}else{ED.nw[it.k]=it.nw?1:0;saveEd()}}
-function count(c){var t=c._it;t.n++;saveN();heat(t)}
 /* interactive clock (clock set popup) */
 var CK=null,CD0='零一二三四五六七八九',CP=['líng','yī','èr','sān','sì','wǔ','liù','qī','bā','jiǔ'];
 function nz(n,two){if(n<10)return two&&n===2?['两','liǎng']:[CD0[n],CP[n]];var t=Math.floor(n/10),u=n%10,h='',p='';if(t>1){h+=CD0[t];p+=CP[t]}h+='十';p+='shí';if(u){h+=CD0[u];p+=CP[u]}return [h,p]}
@@ -358,7 +354,7 @@ function tap(c){
  if(wmode){openWrite(c._it);return}
  if(c._it.set){openSet(c._it.set);return}
  if(+c.dataset.s){hide(c);trySort();return}
- setS(c,2);if(!canHover)hz(c,true);count(c)}
+ setS(c,2);if(!canHover)hz(c,true)}
 grid.addEventListener('click',function(e){if(sup)return;var c=e.target.closest('.c');if(!c)return;
  tap(c)});
 grid.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){var c=e.target.closest('.c');if(c){e.preventDefault();tap(c)}}});
@@ -368,9 +364,7 @@ if(canHover){grid.addEventListener('pointerover',function(e){var c=e.target.clos
 grid.addEventListener('pointerleave',function(){if(hov){hlOff();hz(hov,false);hov=null}})}
 grid.addEventListener('animationend',function(e){if(e.animationName==='cin')e.target.classList.remove('in')});
 
-/* ---- attention: counts are remembered, most-checked words grow and glow ---- */
 function hideAll(){items.forEach(function(i){hide(i.el)})}
-$('#rc').addEventListener('click',function(){if(!confirm('Reset all checked counters?'))return;items.forEach(function(i){i.n=0;heat(i)});saveN();hideAll()});
 
 /* ---- sentence dock ---- */
 var dock=[],saved=[];
@@ -523,7 +517,7 @@ document.addEventListener('pointermove',function(e){
  var ph=overDock()?insIndex():null;
  if(ph!==lastPh){lastPh=ph;renderDock(ph)}});
 document.addEventListener('pointerup',function(){
- if(st){clearTimeout(st.t);if(st.held&&!gh){sup=true;setTimeout(function(){sup=false},60);count(st.el)}}
+ if(st){clearTimeout(st.t);if(st.held&&!gh){sup=true;setTimeout(function(){sup=false},60)}}
  finish(true);st=null});
 document.addEventListener('pointercancel',function(){
  if(st){clearTimeout(st.t);if(st.held&&!gh)hide(st.el)}
@@ -576,7 +570,7 @@ function addWordAt(t,ck,sb){
 function editWord(c){var it=c._it,no={v:it.nw};
  edOpen(c,'Edit word',[['汉字',it.h,1],['pinyin',it.p],['meaning',it.e],['example',it.x,1],['grammar',it.g||'']],function(v){
   if(!v[0]||!v[1]||!v[2])return '汉字, pinyin, meaning needed';
-  it.h=v[0];it.p=v[1];it.e=v[2];it.x=v[3];it.g=v[4]||'';it.nw=no.v;idx(it);persist(it);it.el.remove();it.el=card(it);heat(it);layout();filt()},
+  it.h=v[0];it.p=v[1];it.e=v[2];it.x=v[3];it.g=v[4]||'';it.nw=no.v;idx(it);persist(it);it.el.remove();it.el=card(it);layout();filt()},
   function(){rm(it);layout();filt()},false,no)}
 function newCat(t){edOpen(t,'New category',[['Category name']],function(v){if(!v[0])return 'Name it';
  var c={k:'c'+Date.now().toString(36),n:v[0],h:Math.round(CATS.length*137.5+10)%360};CATS.push(c);ED.cx.push(c);saveEd();layout();filt(true)})}
@@ -615,8 +609,41 @@ wm.addEventListener('pointerdown',function(e){if(e.target===wm)closeWrite()});
 $('#wa').addEventListener('click',function(){if(wcur)openWrite(wcur)});
 $('#wh').addEventListener('click',function(){var i=0;wws.forEach(function(w,k){if(w._i!=null)i=k});var w=wws[i];if(!w)return;w.showOutline({duration:200});setTimeout(function(){w.hideOutline({duration:400})},1600)});
 
+/* ---- practice test: read the sentence, hold to reveal, next ---- */
+var pt=$('#pt'),pts=$('#pts'),ptr=$('#ptr'),PS=[],pst=null;
+(function(){var ch='';(window.PRACTICE||'').split('\n').forEach(function(l){l=l.trim();if(l[0]==='['){ch=l.slice(1,-1);return}var p=l.split('|').map(function(x){return x.trim()});if(p.length===4)PS.push({c:ch,w:p[0],h:p[1],p:p[2],e:p[3]})})})();
+var TTS=window.speechSynthesis,ptl=$('#ptl');if(TTS)TTS.getVoices();
+function ptQuiet(){if(TTS)TTS.cancel()}
+function ptSay(){
+ if(!TTS){ptl.textContent='No speech in this browser';return}
+ var vs=TTS.getVoices(),zh=vs.filter(function(v){return /^(zh[-_](CN|TW)|cmn)/i.test(v.lang)}).sort(function(a,b){return /CN/i.test(b.lang)-/CN/i.test(a.lang)})[0];
+ if(vs.length&&!zh){ptl.textContent='No Chinese voice installed';return}
+ ptQuiet();var u=new SpeechSynthesisUtterance(PS[pst.i].h);u.lang=zh?zh.lang:'zh-CN';if(zh)u.voice=zh;u.rate=.85;TTS.speak(u)}
+ptl.addEventListener('click',ptSay);
+$('#ptb').addEventListener('click',function(){if(pst.i>0){pst.i--;ptShow()}});
+function ptHold(v){ptr.classList.toggle('on',v)}
+function ptShow(){
+ var done=pst.i>=PS.length,s=done?null:PS[pst.i];ptHold(false);ptQuiet();ptl.textContent='Listen';ptl.hidden=done;$('#ptb').disabled=pst.i===0;
+ $('#ptn').textContent=Math.min(pst.i+1,PS.length)+' / '+PS.length;
+ $('#ptw').textContent=done?'':s.c+'\n'+(s.w==='旁白'?'':s.w);
+ $('#pth').textContent=done?'完!':s.h;var y=$('#ptp');y.textContent='';if(!done)y.appendChild(tonify(s.p));
+ ptr.classList.toggle('on',done);$('#pte').textContent=done?'You finished the story.':s.e;
+ pts.hidden=done;$('#ptg').textContent=done?'Start again':'Next';sset('mv_pt',JSON.stringify(pst))}
+function ptOpen(){
+ try{pst=JSON.parse(sget('mv_pt'))}catch(e){pst=null}
+ if(!pst||pst.v!==2||!(pst.i>=0&&pst.i<=PS.length))pst={v:2,i:0};
+ hideAll();pt.hidden=false;ptShow();$('#ptg').focus()}
+$('#pr').addEventListener('click',ptOpen);
+$('#ptx').addEventListener('click',function(){pt.hidden=true;ptQuiet()});
+$('#ptg').addEventListener('click',function(){if(pst.i>=PS.length)pst.i=0;else pst.i++;ptShow()});
+pts.addEventListener('pointerdown',function(e){if(e.button>0)return;e.preventDefault();pts.setPointerCapture(e.pointerId);ptHold(true)});
+['pointerup','pointercancel','lostpointercapture','blur','keyup'].forEach(function(n){pts.addEventListener(n,function(){ptHold(false)})});
+pts.addEventListener('keydown',function(e){if(e.key===' '||e.key==='Enter'){e.preventDefault();ptHold(true)}});
+pts.addEventListener('contextmenu',function(e){e.preventDefault()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){pt.hidden=true;ptQuiet()}});
+
 /* ---- backup / restore (progress, sentences, added words, lessons, settings) ---- */
-var BK=['mv_n','mv_sv','mv_add','mv_ed','mv_dpy','mv_tc'];
+var BK=['mv_pt','mv_sv','mv_add','mv_ed','mv_dpy','mv_tc'];
 $('#bk').addEventListener('click',function(){
  var d={};BK.forEach(function(k){var v=sget(k);if(v!=null)d[k]=v});
  var u=URL.createObjectURL(new Blob([JSON.stringify({v:1,d:d})],{type:'application/json'})),a=document.createElement('a');

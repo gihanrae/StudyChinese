@@ -14,9 +14,9 @@
 <svg id="defs" width="0" height="0" style="position:absolute;left:-9999px" aria-hidden="true"><defs></defs></svg>
 <div class="bar" id="bar">
   <input id="q" type="search" placeholder="Search" aria-label="Search" autocomplete="off">
-  <button id="fit">Fit</button><button id="tn" aria-pressed="false">Tones</button><button id="gl" aria-pressed="false" title="Show group names">Groups</button><button id="wr" aria-pressed="false">Write</button><button id="rc" title="Reset the checked counters">Reset counts</button><button id="ed2" aria-pressed="false">Edit</button>
+  <button id="fit">Fit</button><button id="tn" aria-pressed="false">Tones</button><button id="gl" aria-pressed="false" title="Show group names">Groups</button><button id="wr" aria-pressed="false">Write</button><button id="ed2" aria-pressed="false">Edit</button>
   <span id="et"><button id="nc">+ Category</button><button id="nn" title="Remove every new dot">Clear new</button><button id="ex">Export</button><button id="bk">Backup</button><button id="rt">Restore</button><button id="xr">Reset edits</button><input id="rf" type="file" accept=".json" hidden><span id="am"></span></span>
-  <span class="sp"></span><a class="bt" href="story.html">Story</a><a class="gh" href="https://github.com/gihanrae/StudyChinese" target="_blank" rel="noopener" title="StudyChinese on GitHub" aria-label="StudyChinese on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
+  <span class="sp"></span><button id="pr">Practice</button><a class="gh" href="https://github.com/gihanrae/StudyChinese" target="_blank" rel="noopener" title="StudyChinese on GitHub" aria-label="StudyChinese on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
 </div>
 <div id="ed" hidden></div>
 
@@ -25,6 +25,12 @@
 <div id="tip"></div>
 <div id="wm" hidden><div class="wb"><button id="wx" aria-label="Close">×</button><div class="wt"><b id="wp"></b><span id="we"></span></div><div class="wq" id="wq"></div><div class="wa"><button id="wh">Hint</button><button id="wa">Again</button></div></div></div>
 
+<div id="pt" hidden role="dialog" aria-modal="true" aria-label="Practice test">
+  <div class="pth"><span id="ptn"></span><button id="ptx">Close</button></div>
+  <div class="ptm"><div id="ptw"></div><div id="pth" class="zh" lang="zh-CN"></div><div id="ptr"><div id="ptp"></div><div id="pte"></div></div></div>
+  <div class="ptf"><button id="ptl">Listen</button><button id="pts">Hold to reveal</button><button id="ptb">Back</button><button id="ptg">Next</button></div>
+</div>
+
 <div id="dock">
   <div id="box" class="empty"><div id="cw"></div><input id="ti" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Type words"></div>
   <div class="db"><button id="dp" aria-pressed="false">Pinyin</button><button id="sa" disabled>Save</button><button id="sl" hidden>Saved 0</button><button id="clr" disabled>Clear</button></div>
@@ -32,6 +38,7 @@
 </div>
 
 <script src="data/vocab.js"></script>
+<script src="data/practice.js"></script>
 <script src="data/strokes.js"></script>
 <script src="vendor/hanzi-writer.min.js"></script>
 <script src="js/app.js"></script>

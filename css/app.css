@@ -178,13 +178,7 @@ html,body{height:100%;overflow:hidden}
 #world.lod .c{opacity:0;pointer-events:none}
 #world.lod .lk:not(.root):not(.mid){opacity:0!important}
 /* compact, calm */
-.c{width:64px;height:64px;margin:-32px 0 0 -32px;padding:0;border-radius:50%;
- background:color-mix(in srgb,var(--k),hsl(var(--h) calc(80%*var(--sm,1)) 60%) calc(var(--heat,0)*42%));
- border-color:color-mix(in srgb,hsl(var(--h) calc(var(--s)*var(--sm,1)) var(--bl)),hsl(var(--h) calc(85%*var(--sm,1)) 42%) calc(var(--heat,0)*100%));
- box-shadow:0 0 calc(var(--heat,0)*14px) calc(var(--heat,0)*2px) hsl(var(--h) calc(90%*var(--sm,1)) 55% / calc(var(--heat,0)*.6))}
-
-.c.hot{z-index:2}.c.hot:not(.pop){animation:beat 2.8s ease-in-out infinite}
-@keyframes beat{50%{box-shadow:0 0 calc(6px + var(--heat,0)*16px) calc(var(--heat,0)*4px) hsl(var(--h) calc(90%*var(--sm,1)) 55% / calc(.15 + var(--heat,0)*.5))}}
+.c{width:64px;height:64px;margin:-32px 0 0 -32px;padding:0;border-radius:50%}
 #links.nodots .x2{display:none}
 #world.lod .c{pointer-events:none}
 .intro .c{animation:grow .7s cubic-bezier(.2,.9,.3,1.15) backwards;animation-delay:var(--d,0s)}
@@ -209,8 +203,6 @@ html,body{height:100%;overflow:hidden}
 .hub.root{width:76px;height:76px;flex-direction:column;gap:0;padding:0;border:0;background:var(--fg)}
 .hub.root b{font-size:22px}.hub.root small{font-size:10px}
 .lk{stroke:var(--gh);opacity:.55}.lk.root{stroke-width:1.6;opacity:.5}.lk.mid{stroke-width:1.2;opacity:.45}#links .lk.on{stroke:var(--mut);opacity:.9;stroke-width:1.6}
-.c{background:color-mix(in srgb,var(--k),hsl(var(--h) calc(45%*var(--sm,1)) 62%) calc(var(--heat,0)*30%));box-shadow:0 0 calc(var(--heat,0)*8px) calc(var(--heat,0)*1px) hsl(var(--h) calc(40%*var(--sm,1)) 60%/calc(var(--heat,0)*.35))}
-.c.hot:not(.pop){animation:none}
 @keyframes pop{0%{box-shadow:0 0 0 0 var(--gh)}100%{box-shadow:0 0 0 8px transparent}}
 .ea{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);margin-top:3px;gap:3px;z-index:3}
 body.em .ea{display:flex}
@@ -307,3 +299,16 @@ body.mv .c{box-shadow:none!important}
 .ckz{font:400 22px/1.2 "LXGW WenKai TC","Kaiti SC",STKaiti,KaiTi,serif}.cky{font-size:11px}.cke{font-size:10px;color:var(--mut)}
 .ckl{display:flex;gap:6px;align-items:baseline;font-size:10px;color:var(--mut)}.ckl b{font:400 14px "LXGW WenKai TC","Kaiti SC",STKaiti,KaiTi,serif;color:var(--fg)}
 .ckb{display:flex;gap:6px}
+
+/* practice test */
+#pt{position:fixed;inset:0;z-index:70;background:var(--bg);display:flex;flex-direction:column;padding:calc(10px + env(safe-area-inset-top,0px)) 16px calc(16px + env(safe-area-inset-bottom,0px))}
+#pt[hidden],#pts[hidden]{display:none}
+.pth{display:flex;justify-content:space-between;align-items:center;color:var(--mut);font-size:13px}
+.ptm{flex:1;min-height:0;overflow:auto;display:flex;flex-direction:column;text-align:center;gap:18px;width:100%;max-width:760px;margin:0 auto}
+#ptw{margin-top:auto;padding-top:12px;white-space:pre-line;color:var(--mut);font-size:14px;line-height:1.8}
+#pth{font-size:clamp(30px,7vw,52px);line-height:1.45;}
+#ptr{visibility:hidden;margin-bottom:auto;font-size:18px;line-height:1.5}#ptr.on{visibility:visible}
+#pte{color:var(--mut);font-size:15px}
+.ptf{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%;max-width:520px;margin:10px auto 0}
+.ptf button[hidden]{display:none}
+.ptf button{min-height:56px;font-size:16px;border-radius:10px;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
