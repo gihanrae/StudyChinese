@@ -70,7 +70,7 @@ window.PRACTICE=`
 林娜 | 我喜欢狗！你有贝贝的照片吗？ | Wǒ xǐhuan gǒu! Nǐ yǒu Bèibei de zhàopiàn ma? | I like dogs! Do you have a photo of Beibei?
 力波 | 当然有！看，这是贝贝。 | Dāngrán yǒu! Kàn, zhè shì Bèibei. | Of course! Look, this is Beibei.
 林娜 | 你的汉语真好！你学习汉语几年了？ | Nǐ de Hànyǔ zhēn hǎo! Nǐ xuéxí Hànyǔ jǐ nián le? | Your Chinese is really good! How many years have you studied it?
-力波 | 我学习了一年汉语。两年前，我去了中国。 | Wǒ xuéxí le yì nián Hànyǔ. Liǎng nián qián, wǒ qù le Zhōngguó. | I've studied it for one year. Two years ago, I went to China.
+力波 | 我学习汉语一年了。两年前，我去了中国。 | Wǒ xuéxí Hànyǔ yì nián le. Liǎng nián qián, wǒ qù le Zhōngguó. | I've been studying it for a year. Two years ago, I went to China.
 [四 · 宿舍,很晚了]
 旁白 | 现在很晚了。力波和林娜去宿舍。 | Xiànzài hěn wǎn le. Lìbō hé Lín Nà qù sùshè. | It's late now. Libo and Lin Na go to the dorm.
 林娜 | 你的宿舍在哪儿？ | Nǐ de sùshè zài nǎr? | Where is your dorm?
@@ -96,7 +96,7 @@ window.PRACTICE=`
 力波 | 林娜，你……我……你是我的…… | Lín Nà, nǐ... wǒ... nǐ shì wǒ de... | Lin Na, you... I... you are my...
 林娜 | 你说什么？ | Nǐ shuō shénme? | What are you saying?
 力波 | 我……我…… | Wǒ... wǒ... | I... I...
-林娜 | 我知道。你是我的男朋友吗？ | Wǒ zhīdào. Nǐ shì wǒ de nánpéngyou ma? | I know. Will you be my boyfriend?
+林娜 | 我知道。你是我的男朋友吗？ | Wǒ zhīdào. Nǐ shì wǒ de nánpéngyou ma? | I know. Are you my boyfriend?
 力波 | 是！太高兴了！你什么时候有时间？ | Shì! Tài gāoxìng le! Nǐ shénme shíhou yǒu shíjiān? | Yes! So happy! When are you free?
 林娜 | 明天、今天、现在……都有！ | Míngtiān, jīntiān, xiànzài... dōu yǒu! | Tomorrow, today, now... all of them!
 [五 · 生日,聚会]
@@ -104,7 +104,7 @@ window.PRACTICE=`
 力波 | 生日快乐！祝贺你！你多大了？ | Shēngrì kuàilè! Zhùhè nǐ! Nǐ duō dà le? | Happy birthday! Congratulations! How old are you?
 林娜 | 我二十岁。我二零零六年出生，我属狗。 | Wǒ èrshí suì. Wǒ èr líng líng liù nián chūshēng, wǒ shǔ gǒu. | I'm twenty. I was born in 2006; I'm a Dog.
 力波 | 今天几月几号？星期几？ | Jīntiān jǐ yuè jǐ hào? Xīngqī jǐ? | What's the date today? What day is it?
-林娜 | 今天十二月三号，星期四。星期六下午有我的生日聚会，你参加吗？ | Jīntiān shí'èr yuè sān hào, xīngqīsì. Xīngqīliù xiàwǔ yǒu wǒ de shēngrì jùhuì, nǐ cānjiā ma? | Today is December 3rd, Thursday. Saturday afternoon is my birthday party; will you come?
+林娜 | 今天十二月三号，星期四。星期六晚上有我的生日聚会，你参加吗？ | Jīntiān shí'èr yuè sān hào, xīngqīsì. Xīngqīliù wǎnshang yǒu wǒ de shēngrì jùhuì, nǐ cānjiā ma? | Today is December 3rd, Thursday. Saturday evening is my birthday party; will you come?
 马大为 | 聚会几点开始？ | Jùhuì jǐ diǎn kāishǐ? | What time does the party start?
 林娜 | 晚上六点半。你们可以六点一刻来，别又迟到了！ | Wǎnshang liù diǎn bàn. Nǐmen kěyǐ liù diǎn yí kè lái, bié yòu chídào le! | Half past six in the evening. You can come at a quarter past, and don't be late again!
 力波 | 当然参加！我买蛋糕和一瓶红酒。 | Dāngrán cānjiā! Wǒ mǎi dàngāo hé yì píng hóngjiǔ. | Of course! I'll buy a cake and a bottle of red wine.
@@ -171,7 +171,7 @@ window.PRACTICE=`
 林娜 | 医生，我明天有课，请您给我写一张请假条吧。 | Yīshēng, wǒ míngtiān yǒu kè, qǐng nín gěi wǒ xiě yì zhāng qǐngjiàtiáo ba. | Doctor, I have class tomorrow. Please write me a leave note.
 医生 | 好。回家休息吧。 | Hǎo. Huí jiā xiūxi ba. | Sure. Go home and rest.
 旁白 | 力波下课以后来看林娜。她在睡觉，他在词典下面放了一张便条。 | Lìbō xiàkè yǐhòu lái kàn Lín Nà. Tā zài shuìjiào, tā zài cídiǎn xiàmiàn fàng le yì zhāng biàntiáo. | Libo comes to see Lin Na after class. She is asleep, so he leaves a note under the dictionary.
-旁白 | 便条上写：吃药的钟点是八点和一点。起床以后给我打电话。 | Biàntiáo shang xiě: chī yào de zhōngdiǎn shì bā diǎn hé yì diǎn. Qǐchuáng yǐhòu gěi wǒ dǎ diànhuà. | The note says: take your medicine at eight and one o'clock. Call me when you get up.
+旁白 | 便条上写着：吃药的钟点是八点和一点。起床以后给我打电话。 | Biàntiáo shang xiězhe: chī yào de zhōngdiǎn shì bā diǎn hé yì diǎn. Qǐchuáng yǐhòu gěi wǒ dǎ diànhuà. | The note says: take your medicine at eight and one o'clock. Call me when you get up.
 力波 | 你应该听医生的话，好好休息。 | Nǐ yīnggāi tīng yīshēng de huà, hǎohāo xiūxi. | You should listen to the doctor and rest properly.
 力波 | 走吧，回宿舍我给你烧水。 | Zǒu ba, huí sùshè wǒ gěi nǐ shāo shuǐ. | Come on, back at the dorm I'll boil you some water.
 [八 · 租房子]
@@ -182,8 +182,8 @@ window.PRACTICE=`
 林娜 | 很好，可是房租包括水电费吗？ | Hěn hǎo, kěshì fángzū bāokuò shuǐdiànfèi ma? | Great, but does the rent include water and electricity?
 经理 | 包括。我很热心，喜欢帮助年轻人，这件事儿我来办。 | Bāokuò. Wǒ hěn rèxīn, xǐhuan bāngzhù niánqīng rén, zhè jiàn shìr wǒ lái bàn. | It does. I'm keen to help young people; leave this matter to me.
 力波 | 真巧！这位经理的女儿也是留学生。 | Zhēn qiǎo! Zhè wèi jīnglǐ de nǚ'ér yě shì liúxuéshēng. | What a coincidence! His daughter is studying abroad too.
-经理 | 那个姑娘过去住在南方，去年去了欧洲旅行。 | Nàge gūniang guòqù zhù zài nánfāng, qùnián qù le Ōuzhōu lǚxíng. | The girl used to live in the south, and last year she went travelling in Europe.
-经理 | 她上过上海的幼儿园、小学、初中和高中，中学毕业后上大学。 | Tā shàngguo Shànghǎi de yòu'éryuán, xiǎoxué, chūzhōng hé gāozhōng, zhōngxué bìyè hòu shàng dàxué. | She went to kindergarten, primary, junior and senior school in Shanghai, then university.
+经理 | 我家姑娘过去住在南方，去年去了欧洲旅行。 | Wǒ jiā gūniang guòqù zhù zài nánfāng, qùnián qù le Ōuzhōu lǚxíng. | My girl used to live in the south, and last year she went travelling in Europe.
+经理 | 她上过上海的幼儿园、小学、初中和高中，中学毕业后上了大学。 | Tā shàngguo Shànghǎi de yòu'éryuán, xiǎoxué, chūzhōng hé gāozhōng, zhōngxué bìyè hòu shàngle dàxué. | She went to kindergarten, primary, junior and senior school in Shanghai, then university.
 [九 · 新房子，过节]
 旁白 | 晴天的中午，林娜整理新房子，洗衣服。 | Qíngtiān de zhōngwǔ, Lín Nà zhěnglǐ xīn fángzi, xǐ yīfu. | At noon on a sunny day, Lin Na tidies the new flat and washes clothes.
 旁白 | 经理的小儿子跑进来。林娜问他：“你几岁了？” | Jīnglǐ de xiǎo érzi pǎo jìnlái. Lín Nà wèn tā: “Nǐ jǐ suì le?” | The manager's little son runs in. Lin Na asks him, "How old are you?"

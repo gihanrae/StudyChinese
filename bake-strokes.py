@@ -1,7 +1,7 @@
 """Embed stroke data for every character in data/vocab.js into data/strokes.js (needs internet once)."""
 import json, re, urllib.request, urllib.parse
 HAN = re.compile(r'[\u3400-\u9fff]')
-v = open('data/vocab.js', encoding='utf8').read()
+v = ''.join(open(f, encoding='utf8').read() for f in ('data/vocab.js', 'data/practice.js'))
 s = open('data/strokes.js', encoding='utf8').read()
 a = s.index('window.HZD=') + 11
 hzd, end = json.JSONDecoder().raw_decode(s, a)

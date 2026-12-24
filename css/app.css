@@ -1,5 +1,5 @@
 :root{--bg:#fafaf7;--fg:#1c1c1a;--mut:#6b6b66;--ln:#e2e0d8;--gh:#c9c7be;--s:42%;--l:93%;--bl:83%;--dl:66%;color-scheme:light}
-@media (prefers-color-scheme:dark){:root{--bg:#18181a;--fg:#ececea;--mut:#9a9a95;--ln:#2e2e30;--gh:#4a4a4f;--s:20%;--l:20%;--bl:29%;--dl:55%;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#18181a;--fg:#ececea;--mut:#9a9a95;--ln:#2e2e30;--gh:#4a4a4f;--s:20%;--l:20%;--bl:29%;--dl:55%;color-scheme:dark}
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--bg);color:var(--fg);font:11px/1.2 system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
 body{padding:env(safe-area-inset-top,0) 8px 0;-webkit-tap-highlight-color:transparent}
@@ -102,7 +102,7 @@ body.dpy .chip .cp{display:block}
 
 /* tones */
 :root{--tl:38%}
-@media (prefers-color-scheme:dark){:root{--tl:70%}}
+:root[data-theme=dark]{--tl:70%}
 body.tc .t1{color:hsl(212 62% var(--tl))}body.tc .t2{color:hsl(140 52% var(--tl))}body.tc .t3{color:hsl(30 70% var(--tl))}body.tc .t4{color:hsl(352 62% var(--tl))}body.tc .t5{color:var(--mut)}
 .tl{display:inline-flex;gap:4px}.tl i{font-style:normal;font-weight:700}
 /* example tip */
@@ -196,7 +196,7 @@ html,body{height:100%;overflow:hidden}
 
 /* calm theme + compact hubs + edit mode */
 :root{--bg:#f6f5f2;--fg:#2b2b2a;--mut:#7a7975;--ln:#e6e4de;--gh:#d3d1ca;--s:16%;--l:94%;--bl:86%;--dl:62%}
-@media (prefers-color-scheme:dark){:root{--bg:#171718;--fg:#dcdcd9;--mut:#8d8d89;--ln:#2a2a2c;--gh:#454548;--s:11%;--l:19%;--bl:26%;--dl:52%}}
+:root[data-theme=dark]{--bg:#171718;--fg:#dcdcd9;--mut:#8d8d89;--ln:#2a2a2c;--gh:#454548;--s:11%;--l:19%;--bl:26%;--dl:52%}
 .hub{min-width:0;padding:2px 9px;flex-direction:row;gap:5px;font-size:11px;border-width:1px;border-color:hsl(var(--h) calc(var(--s)*var(--sm,1)) var(--bl))}
 .hub small{font-size:9px}
 .hub.sub{padding:1px 7px;font-size:10px;max-width:84px;border-width:1px}
@@ -231,7 +231,7 @@ body.em .hub{outline:1px dashed var(--gh);outline-offset:2px}body.em .c{cursor:t
 .hub.off{border-style:dashed}
 
 /* groups = slim vertical tabs inline in the flow (no tiles) */
-:root{--cl:80%}@media (prefers-color-scheme:dark){:root{--cl:38%}}
+:root{--cl:80%}:root[data-theme=dark]{--cl:38%}
 .hub,.hub.sub{display:block;width:16px;height:56px;min-width:0;max-width:none;padding:0;border:0;border-radius:3px;writing-mode:vertical-rl;text-align:center;line-height:16px;white-space:nowrap;overflow:visible;box-shadow:none;color:var(--fg);
  background:hsl(var(--h) calc(var(--s)*var(--sm,1)*2.6) var(--cl))}
 .hub.sub{background:hsl(var(--h) calc(var(--s)*var(--sm,1)*1.6) var(--bl))}
@@ -311,4 +311,21 @@ body.mv .c{box-shadow:none!important}
 #pte{color:var(--mut);font-size:15px}
 .ptf{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%;max-width:520px;margin:10px auto 0}
 .ptf button[hidden]{display:none}
-.ptf button{min-height:56px;font-size:16px;border-radius:10px;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.ptf button{transition:transform .1s;min-height:56px;font-size:16px;border-radius:10px;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+
+/* paper grain and soft mottling, drawn over everything without blocking taps */
+#paper{position:fixed;inset:0;z-index:999;pointer-events:none;opacity:.55;background:url(../data/paper-grain.png) 0 0/512px,url(../data/paper-mottle.png) 0 0/1400px}
+:root[data-theme=dark] #paper{opacity:.3}
+/* animations */
+#pth .ink{display:inline-block;white-space:nowrap}
+#pth svg{width:1em;height:1em;vertical-align:-.12em;fill:currentColor}
+#pth svg .s{fill:none;stroke:currentColor;stroke-width:190;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1 2;stroke-dashoffset:1.1;animation:write .11s linear forwards}
+@keyframes write{to{stroke-dashoffset:0}}
+#pt:not([hidden]){animation:sheet .3s ease-out}
+@keyframes sheet{from{opacity:0;transform:translateY(14px)}}
+#ptr.on{animation:sheet .25s ease-out}
+.ptf button:active:not(:disabled){transform:scale(.96)}
+@media (prefers-reduced-motion:reduce){#pt:not([hidden]),#ptr.on{animation:none}}
+/* practice mode is always white, whatever the theme */
+#pt{--bg:#fff;--fg:#2b2b2a;--mut:#6b6b66;--ln:#e6e4de;--tl:38%;color:var(--fg);color-scheme:light}
+body:has(#pt:not([hidden])) #paper{display:none}

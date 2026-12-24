@@ -22,7 +22,7 @@ Pinyin and meaning hide again after 4 seconds.
 
 ## Practice test
 
-**Practice** tells one continuous story, one sentence at a time, in order. Read it, hold **Hold to reveal** for pinyin and meaning, then **Next** or **Back**. **Listen** reads the sentence aloud using your device’s Chinese voice. Your place is remembered. The sentences cover every word in the list; after adding words, add a line for them in `data/practice.js`.
+**Practice** tells one continuous story, one sentence at a time, in order. Read it, tap **Reveal** to show or hide pinyin and meaning, then **Next** or **Back**. **Listen** reads the sentence aloud using your device’s Chinese voice, or online audio if there is none. Your place is remembered. The sentences cover every word in the list; after adding words, add a line for them in `data/practice.js`.
 
 ## Colors
 
