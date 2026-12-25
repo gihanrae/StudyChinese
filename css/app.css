@@ -326,6 +326,5 @@ body.mv .c{box-shadow:none!important}
 #ptr.on{animation:sheet .25s ease-out}
 .ptf button:active:not(:disabled){transform:scale(.96)}
 @media (prefers-reduced-motion:reduce){#pt:not([hidden]),#ptr.on{animation:none}}
-/* practice mode is always white, whatever the theme */
-#pt{--bg:#fff;--fg:#2b2b2a;--mut:#6b6b66;--ln:#e6e4de;--tl:38%;color:var(--fg);color-scheme:light}
-body:has(#pt:not([hidden])) #paper{display:none}
+/* phones: no full-screen paper overlay (it forced a repaint on every frame) */
+@media (pointer:coarse){#paper{display:none}}
